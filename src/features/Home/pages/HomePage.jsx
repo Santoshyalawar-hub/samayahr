@@ -4536,7 +4536,7 @@ export default function HomePage() {
               }}
             >
               <a
-                href="mailto:support@zlabs.com"
+                href="mailto:support@samayahr.in"
                 style={{
                   display: "flex",
                   alignItems: "center",
@@ -4564,7 +4564,7 @@ export default function HomePage() {
                     d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
                   />
                 </svg>
-                support@zlabs.com
+                support@samayahr.in
               </a>
               <span style={{ fontSize: 11, color: "#283246", fontWeight: 600 }}>
                 DPDPA 2023 Compliant
@@ -4662,8 +4662,8 @@ export default function HomePage() {
                 fontWeight: 500,
               }}
             >
-              © {new Date().getFullYear()} Zlabs Innovation Pvt. Ltd. · SamayaHR
-              is a registered trademark.
+              © {new Date().getFullYear()} samayahr.in · SamayaHR is a
+              registered trademark.
             </p>
             <div style={{ display: "flex", gap: 20 }}>
               {[

@@ -1,8 +1,8 @@
-import React, { useState, useEffect, useRef } from 'react';
+﻿import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import PricingSection from '../components/PricingSection.jsx';
 
-/* ══ TOKENS: Navy #0D1F2D · Coral #FF6B35 · Teal #00C2A8 · Surface #F7F8FA ══ */
+/* â•â• TOKENS: Navy #0D1F2D Â· Coral #FF6B35 Â· Teal #00C2A8 Â· Surface #F7F8FA â•â• */
 
 const CSS = `
 @import url('https://fonts.googleapis.com/css2?family=Sora:wght@700;800;900&family=DM+Sans:wght@400;500;600&display=swap');
@@ -56,14 +56,14 @@ h1,h2,h3{font-family:'Sora',sans-serif}
 .pulse-dot{animation:pulse-dot 2s ease-in-out infinite}
 `;
 
-/* ─── helpers ─── */
+/* â”€â”€â”€ helpers â”€â”€â”€ */
 const S = (styles) => ({ style: styles });
 const Pill = ({ c }) => <span className="spill">{c}</span>;
-const Li = ({ c }) => <li style={{ display:'flex',alignItems:'center',gap:10,marginBottom:10 }}><span className="chteal">✓</span><span style={{ fontSize:14,color:'#4b5563',fontWeight:500 }}>{c}</span></li>;
+const Li = ({ c }) => <li style={{ display:'flex',alignItems:'center',gap:10,marginBottom:10 }}><span className="chteal">âœ“</span><span style={{ fontSize:14,color:'#4b5563',fontWeight:500 }}>{c}</span></li>;
 
-/* ══════════════════════════════════════════════════════════
-   VISUAL 1 ─ HERO: Full App Dashboard (laptop)
-══════════════════════════════════════════════════════════ */
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   VISUAL 1 â”€ HERO: Full App Dashboard (laptop)
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 function HeroDashboard() {
   const [activeNav, setActiveNav] = useState(0);
   const [tick, setTick] = useState(0);
@@ -94,7 +94,7 @@ function HeroDashboard() {
         <div style={{ background: '#f0f2f5', borderRadius: '10px 10px 0 0', overflow: 'hidden', height: 320, display: 'flex' }}>
           <div style={{ width: 52, background: '#0D1F2D', display: 'flex', flexDirection: 'column', alignItems: 'center', paddingTop: 14, gap: 6, flexShrink: 0 }}>
             <img src="/SamayaHRSidebar.png" alt="SamayaHR" style={{ width: 30, height: 30, borderRadius: 9, objectFit: 'contain', marginBottom: 6, flexShrink: 0 }} />
-            {['📊','⏱️','💸','👥','📅','🔐'].map((ic, i) => (
+            {['ðŸ“Š','â±ï¸','ðŸ’¸','ðŸ‘¥','ðŸ“…','ðŸ”'].map((ic, i) => (
               <div key={i} onClick={() => setActiveNav(i)} style={{ width: 34, height: 34, borderRadius: 9, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 14, cursor: 'pointer', background: i === activeNav ? 'rgba(255,107,53,.25)' : 'transparent', borderLeft: i === activeNav ? '2px solid #FF6B35' : '2px solid transparent', transition: 'all .2s' }}>{ic}</div>
             ))}
           </div>
@@ -114,10 +114,10 @@ function HeroDashboard() {
             </div>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', gap: 7, marginBottom: 12 }}>
               {[
-                { l: 'Total Staff', v: '124', d: '↑ 3 new', bg: '#fff', dc: '#00C2A8' },
+                { l: 'Total Staff', v: '124', d: 'â†‘ 3 new', bg: '#fff', dc: '#00C2A8' },
                 { l: 'Present Today', v: '116', d: '93.5%', bg: '#e8fdf7', dc: '#00C2A8' },
                 { l: 'On Leave', v: '8', d: '6.5%', bg: '#fff7ed', dc: '#FF6B35' },
-                { l: 'Payroll Due', v: '₹1.4L', d: '✓ Auto', bg: '#f0fdf4', dc: '#16a34a' },
+                { l: 'Payroll Due', v: 'â‚¹1.4L', d: 'âœ“ Auto', bg: '#f0fdf4', dc: '#16a34a' },
               ].map(s => (
                 <div key={s.l} style={{ background: s.bg, border: '1px solid rgba(0,0,0,.05)', borderRadius: 10, padding: '7px 9px' }}>
                   <div style={{ fontSize: 7, color: '#9ca3af', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.04em', marginBottom: 3 }}>{s.l}</div>
@@ -130,7 +130,7 @@ function HeroDashboard() {
               <div style={{ background: '#fff', borderRadius: 10, padding: 10, border: '1px solid rgba(0,0,0,.05)' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
                   <span style={{ fontSize: 8, fontWeight: 700, color: '#374151', textTransform: 'uppercase', letterSpacing: '.06em' }}>Weekly Attendance</span>
-                  <span style={{ fontSize: 7, color: '#FF6B35', fontWeight: 700 }}>View All →</span>
+                  <span style={{ fontSize: 7, color: '#FF6B35', fontWeight: 700 }}>View All â†’</span>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'flex-end', gap: 4, height: 60, marginBottom: 6 }}>
                   {[85, 92, 78, 95, 88, 52, 48].map((h, i) => (
@@ -151,7 +151,7 @@ function HeroDashboard() {
                           <div style={{ fontSize: 6, color: '#9ca3af' }}>{e.dept}</div>
                         </div>
                       </div>
-                      <div style={{ fontSize: 7, fontWeight: 700, color: '#00A896', background: '#e8fdf7', padding: '2px 5px', borderRadius: 999 }}>✓ {e.time}</div>
+                      <div style={{ fontSize: 7, fontWeight: 700, color: '#00A896', background: '#e8fdf7', padding: '2px 5px', borderRadius: 999 }}>âœ“ {e.time}</div>
                     </div>
                   ))}
                 </div>
@@ -160,7 +160,7 @@ function HeroDashboard() {
                 <div style={{ background: 'linear-gradient(135deg,#0D1F2D,#162639)', borderRadius: 10, padding: '10px 12px', flex: 1 }}>
                   <div style={{ fontSize: 7, color: '#6b7280', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.08em', marginBottom: 8 }}>March Payroll</div>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8 }}>
-                    <div className="fd" style={{ fontSize: 20, fontWeight: 900, color: '#fff' }}>₹41,500</div>
+                    <div className="fd" style={{ fontSize: 20, fontWeight: 900, color: '#fff' }}>â‚¹41,500</div>
                     <div style={{ position: 'relative', width: 38, height: 38 }}>
                       <svg viewBox="0 0 38 38" style={{ width: 38, height: 38, transform: 'rotate(-90deg)' }}>
                         <circle cx="19" cy="19" r="15" fill="none" stroke="rgba(255,255,255,.1)" strokeWidth="4.5" />
@@ -170,7 +170,7 @@ function HeroDashboard() {
                     </div>
                   </div>
                   <div style={{ display: 'flex', gap: 5, marginBottom: 8 }}>
-                    {[['Base','₹30K','#818cf8'],['Bonus','₹9K','#00C2A8'],['Ded.','₹2.5K','#FF6B35']].map(([l,v,c]) => (
+                    {[['Base','â‚¹30K','#818cf8'],['Bonus','â‚¹9K','#00C2A8'],['Ded.','â‚¹2.5K','#FF6B35']].map(([l,v,c]) => (
                       <div key={l} style={{ flex: 1, background: 'rgba(255,255,255,.06)', borderRadius: 6, padding: '4px 6px', textAlign: 'center' }}>
                         <div style={{ fontSize: 9, fontWeight: 800, color: c }}>{v}</div>
                         <div style={{ fontSize: 6, color: '#6b7280', marginTop: 1 }}>{l}</div>
@@ -186,10 +186,10 @@ function HeroDashboard() {
                   </div>
                 </div>
                 <button style={{ width: '100%', padding: '8px 0', borderRadius: 8, fontWeight: 800, fontSize: 9, background: 'linear-gradient(135deg,#FF6B35,#FF5722)', color: '#fff', border: 'none', cursor: 'pointer', letterSpacing: '.04em', boxShadow: '0 4px 12px rgba(255,107,53,.4)' }}>
-                  ⚡ Run Payroll Now →
+                  âš¡ Run Payroll Now â†’
                 </button>
                 <div style={{ display: 'flex', gap: 5 }}>
-                  {[['PF','✓','#00C2A8'],['TDS','✓','#818cf8'],['ESI','✓','#34d399']].map(([l,ic,c]) => (
+                  {[['PF','âœ“','#00C2A8'],['TDS','âœ“','#818cf8'],['ESI','âœ“','#34d399']].map(([l,ic,c]) => (
                     <div key={l} style={{ flex: 1, background: '#fff', borderRadius: 7, padding: '4px 0', textAlign: 'center', border: '1px solid #f3f4f6' }}>
                       <div style={{ fontSize: 9, fontWeight: 800, color: c }}>{ic}</div>
                       <div style={{ fontSize: 6, color: '#9ca3af', fontWeight: 700 }}>{l}</div>
@@ -207,9 +207,9 @@ function HeroDashboard() {
   );
 }
 
-/* ══════════════════════════════════════════════════════════
-   VISUAL 1b ─ HERO PHONE
-══════════════════════════════════════════════════════════ */
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   VISUAL 1b â”€ HERO PHONE
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 function HeroPhone() {
   const [secs, setSecs] = useState(6 * 3600 + 42 * 60 + 11);
   const [pulse, setPulse] = useState(true);
@@ -234,9 +234,9 @@ function HeroPhone() {
         </div>
         <div style={{ margin: '8px 8px 0', borderRadius: 14, padding: '10px 12px', background: 'linear-gradient(135deg,#0D1F2D,#1a3a52)', position: 'relative', overflow: 'hidden' }}>
           <div style={{ position: 'absolute', right: -10, top: -10, width: 50, height: 50, borderRadius: '50%', background: 'rgba(255,107,53,.15)' }} />
-          <div style={{ fontSize: 8, color: '#FF6B35', fontWeight: 700, marginBottom: 2 }}>Good morning 👋</div>
+          <div style={{ fontSize: 8, color: '#FF6B35', fontWeight: 700, marginBottom: 2 }}>Good morning ðŸ‘‹</div>
           <div className="fd" style={{ fontSize: 14, color: '#fff', fontWeight: 900 }}>Kumar Raj</div>
-          <div style={{ fontSize: 8, color: '#6b7280', marginTop: 2 }}>Design Lead · Thursday</div>
+          <div style={{ fontSize: 8, color: '#6b7280', marginTop: 2 }}>Design Lead Â· Thursday</div>
         </div>
         <div style={{ margin: '8px 8px', background: '#fff', borderRadius: 14, padding: '12px 14px', border: '1px solid #e5e7eb', boxShadow: '0 2px 12px rgba(0,194,168,.08)' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 4 }}>
@@ -253,19 +253,19 @@ function HeroPhone() {
         </div>
         <div style={{ margin: '0 8px 8px', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 6 }}>
           <div style={{ background: '#fff7ed', borderRadius: 12, padding: '8px 10px', border: '1px solid #fed7aa' }}>
-            <div style={{ fontSize: 7, color: '#FF6B35', fontWeight: 700, marginBottom: 2 }}>☕ Break</div>
+            <div style={{ fontSize: 7, color: '#FF6B35', fontWeight: 700, marginBottom: 2 }}>â˜• Break</div>
             <div className="fd" style={{ fontSize: 14, color: '#FF6B35', fontWeight: 900 }}>00:30</div>
           </div>
           <div style={{ background: '#f0fdf4', borderRadius: 12, padding: '8px 10px', border: '1px solid #bbf7d0' }}>
-            <div style={{ fontSize: 7, color: '#16a34a', fontWeight: 700, marginBottom: 2 }}>⚡ OT</div>
+            <div style={{ fontSize: 7, color: '#16a34a', fontWeight: 700, marginBottom: 2 }}>âš¡ OT</div>
             <div className="fd" style={{ fontSize: 14, color: '#16a34a', fontWeight: 900 }}>01:12</div>
           </div>
         </div>
         <div style={{ margin: '0 8px 8px' }}>
-          <button style={{ width: '100%', background: 'linear-gradient(135deg,#FF6B35,#FF5722)', color: '#fff', fontWeight: 800, fontSize: 10, padding: '10px 0', borderRadius: 12, border: 'none', cursor: 'pointer', boxShadow: '0 4px 14px rgba(255,107,53,.4)', letterSpacing: '.04em' }}>⏹ Stop Work</button>
+          <button style={{ width: '100%', background: 'linear-gradient(135deg,#FF6B35,#FF5722)', color: '#fff', fontWeight: 800, fontSize: 10, padding: '10px 0', borderRadius: 12, border: 'none', cursor: 'pointer', boxShadow: '0 4px 14px rgba(255,107,53,.4)', letterSpacing: '.04em' }}>â¹ Stop Work</button>
         </div>
         <div style={{ margin: '0 8px', display: 'flex', flexDirection: 'column', gap: 4 }}>
-          {[['📅','Apply Leave','3 pending','#fff7ed'],['₹','View Payslip','Mar 2026','#e8fdf7'],['📊','My Analytics','98% month','#f0f9ff']].map(([ic,lb,sub,bg]) => (
+          {[['ðŸ“…','Apply Leave','3 pending','#fff7ed'],['â‚¹','View Payslip','Mar 2026','#e8fdf7'],['ðŸ“Š','My Analytics','98% month','#f0f9ff']].map(([ic,lb,sub,bg]) => (
             <div key={lb} style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', background: '#fff', borderRadius: 10, padding: '6px 10px', border: '1px solid #f3f4f6' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 7 }}>
                 <div style={{ width: 24, height: 24, borderRadius: 7, background: bg, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 11 }}>{ic}</div>
@@ -274,7 +274,7 @@ function HeroPhone() {
                   <div style={{ fontSize: 7, color: '#9ca3af' }}>{sub}</div>
                 </div>
               </div>
-              <span style={{ fontSize: 11, color: '#d1d5db' }}>›</span>
+              <span style={{ fontSize: 11, color: '#d1d5db' }}>â€º</span>
             </div>
           ))}
         </div>
@@ -283,19 +283,19 @@ function HeroPhone() {
   );
 }
 
-/* ══════════════════════════════════════════════════════════
-   VISUAL 2 ─ ATTENDANCE
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   VISUAL 2 â”€ ATTENDANCE
    Matches the real "My Attendance" page exactly:
    - Light white card (not dark)
    - SamayaHR top nav strip + Clock In button
    - Employee status bar (name, Not Started, check-in, present count)
-   - Year nav ‹ 2026 › + P/L/A/H stat badges
-   - Horizontal calendar: dark header row (MONTH + day 1–31)
+   - Year nav â€¹ 2026 â€º + P/L/A/H stat badges
+   - Horizontal calendar: dark header row (MONTH + day 1â€“31)
      then month rows (Jan/Feb/Mar) with colored badge cells
    - P=blue, A=orange, H=yellow, L=purple (matches screenshot)
    - Footer legend + Live sync dot
    - Floating GPS + streak badges
-══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 function AttendanceVisual() {
   const now = new Date(); const currentYear = now.getFullYear(); const currentMonthIndex = now.getMonth(); const todayDay = now.getDate();
   const [hoveredCell, setHoveredCell] = useState(null);
@@ -365,7 +365,7 @@ function AttendanceVisual() {
   return (
     <div style={{ position: 'relative', width: '100%', maxWidth: 900, marginLeft: 'auto', animation: 'floatY 6s ease-in-out infinite' }}>
 
-      {/* ── Main white card ── */}
+      {/* â”€â”€ Main white card â”€â”€ */}
       <div style={{
         background: '#ffffff',
         borderRadius: 18,
@@ -374,7 +374,7 @@ function AttendanceVisual() {
         border: '1px solid #f1f5f9',
       }}>
 
-        {/* ── Top nav bar: SamayaHR branding + Clock In ── */}
+        {/* â”€â”€ Top nav bar: SamayaHR branding + Clock In â”€â”€ */}
         <div style={{
           background: '#ffffff', borderBottom: '1px solid #f1f5f9',
           padding: '10px 16px', display: 'flex', alignItems: 'center', justifyContent: 'space-between',
@@ -382,11 +382,11 @@ function AttendanceVisual() {
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
             <img src="/SamayaHRSidebar.png" alt="SamayaHR" style={{ width: 28, height: 28, borderRadius: 8, objectFit: 'contain', flexShrink: 0 }} />
             <div>
-            <div style={{ fontSize: 7, color: '#94a3b8', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.07em' }}>SAMAYAHR · SAMPLE</div>
+            <div style={{ fontSize: 7, color: '#94a3b8', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.07em' }}>SAMAYAHR Â· SAMPLE</div>
               <div className="fd" style={{ fontSize: 13, fontWeight: 900, color: '#0D1F2D', lineHeight: 1.1 }}>My Attendance</div>
             </div>
           </div>
-          {/* Clock In button — coral, exactly like real app */}
+          {/* Clock In button â€” coral, exactly like real app */}
           <div style={{
             background: 'linear-gradient(135deg,#FF6B35,#FF5722)', color: '#fff',
             borderRadius: 9, padding: '6px 14px',
@@ -395,11 +395,11 @@ function AttendanceVisual() {
             display: 'flex', alignItems: 'center', gap: 5,
             animation: tick % 4 === 0 ? 'glow .6s ease' : 'none',
           }}>
-            <span style={{ fontSize: 9 }}>▶</span> Clock In
+            <span style={{ fontSize: 9 }}>â–¶</span> Clock In
           </div>
         </div>
 
-        {/* ── Employee status row ── */}
+        {/* â”€â”€ Employee status row â”€â”€ */}
         <div style={{
           background: '#f8fafc', borderBottom: '1px solid #f1f5f9',
           padding: '8px 16px', display: 'flex', alignItems: 'center', gap: 10,
@@ -411,13 +411,13 @@ function AttendanceVisual() {
             <div style={{ fontSize: 11, fontWeight: 800, color: '#0D1F2D' }}>Employee</div>
             <div style={{ display: 'flex', alignItems: 'center', gap: 5, marginTop: 2 }}>
               <span style={{ fontSize: 7.5, background: '#f1f5f9', color: '#64748b', borderRadius: 999, padding: '1px 8px', fontWeight: 700, border: '1px solid #e2e8f0' }}>Not Started</span>
-              <span style={{ fontSize: 7, color: '#94a3b8', fontWeight: 600 }}>{`TODAY · ${now.toLocaleDateString("en", { month: "short", day: "numeric" }).toUpperCase()}`}</span>
+              <span style={{ fontSize: 7, color: '#94a3b8', fontWeight: 600 }}>{`TODAY Â· ${now.toLocaleDateString("en", { month: "short", day: "numeric" }).toUpperCase()}`}</span>
             </div>
           </div>
           {/* Check-in time */}
           <div style={{ textAlign: 'center', marginRight: 12 }}>
             <div style={{ fontSize: 7, color: '#94a3b8', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.05em' }}>CHECK-IN</div>
-            <div style={{ fontSize: 12, fontWeight: 900, color: '#0D1F2D' }}>—</div>
+            <div style={{ fontSize: 12, fontWeight: 900, color: '#0D1F2D' }}>â€”</div>
           </div>
           {/* Present count */}
           <div style={{ textAlign: 'center' }}>
@@ -427,7 +427,7 @@ function AttendanceVisual() {
           </div>
         </div>
 
-        {/* ── Year nav + Stat badges ── */}
+        {/* â”€â”€ Year nav + Stat badges â”€â”€ */}
         <div style={{
           padding: '8px 16px', background: '#fff',
           display: 'flex', alignItems: 'center', justifyContent: 'space-between',
@@ -435,9 +435,9 @@ function AttendanceVisual() {
         }}>
           {/* Year navigator */}
           <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-            <button style={{ width: 22, height: 22, borderRadius: 6, border: '1.5px solid #e2e8f0', background: '#fff', fontSize: 10, color: '#64748b', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>‹</button>
+            <button style={{ width: 22, height: 22, borderRadius: 6, border: '1.5px solid #e2e8f0', background: '#fff', fontSize: 10, color: '#64748b', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>â€¹</button>
             <span style={{ background: '#fff7ed', border: '2px solid #f97316', borderRadius: 9, padding: '3px 14px', fontSize: 12, fontWeight: 900, color: '#c2410c' }}>{currentYear}</span>
-            <button style={{ width: 22, height: 22, borderRadius: 6, border: '1.5px solid #e2e8f0', background: '#fff', fontSize: 10, color: '#64748b', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>›</button>
+            <button style={{ width: 22, height: 22, borderRadius: 6, border: '1.5px solid #e2e8f0', background: '#fff', fontSize: 10, color: '#64748b', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>â€º</button>
           </div>
           {/* P / L / A / H badges */}
           <div style={{ display: 'flex', alignItems: 'center', gap: 5 }}>
@@ -455,8 +455,8 @@ function AttendanceVisual() {
           </div>
         </div>
 
-        {/* ══ Horizontal Calendar Grid ══
-            Dark header row: MONTH col + day numbers 1–31
+        {/* â•â• Horizontal Calendar Grid â•â•
+            Dark header row: MONTH col + day numbers 1â€“31
             Then month rows with colored badge cells            */}
         <div style={{ overflowX: 'auto', background: '#fff' }}>
           <div style={{ minWidth: 840 }}>
@@ -522,7 +522,7 @@ function AttendanceVisual() {
           </div>
         </div>
 
-        {/* ── Legend footer ── */}
+        {/* â”€â”€ Legend footer â”€â”€ */}
         <div style={{
           padding: '8px 16px', background: '#f8fafc', borderTop: '1px solid #f1f5f9',
           display: 'flex', alignItems: 'center', gap: 14,
@@ -542,23 +542,23 @@ function AttendanceVisual() {
 
       {/* Floating GPS badge */}
       <div style={{ position:'absolute', top:-12, right:-16, background:'#fff', borderRadius:11, padding:'6px 10px', boxShadow:'0 6px 20px rgba(0,0,0,.12)', border:'1px solid #f0f0f0', display:'flex', alignItems:'center', gap:6, animation:'floatY2 4s ease-in-out infinite' }}>
-        <span style={{ fontSize:14 }}>📍</span>
+        <span style={{ fontSize:14 }}>ðŸ“</span>
         <div><div style={{ fontSize:9, fontWeight:800, color:'#0D1F2D' }}>Calendar preview</div><div style={{ fontSize:7.5, color:'#00C2A8', fontWeight:700 }}>Illustrative data</div></div>
       </div>
 
       {/* Floating streak badge */}
       <div style={{ position:'absolute', bottom:-12, left:-16, background:'#fff', borderRadius:11, padding:'6px 10px', boxShadow:'0 6px 20px rgba(0,0,0,.12)', border:'1px solid #f0f0f0', display:'flex', alignItems:'center', gap:6, animation:'floatY2 4s ease-in-out infinite 1.2s' }}>
-        <span style={{ fontSize:14 }}>🔥</span>
+        <span style={{ fontSize:14 }}>ðŸ”¥</span>
         <div><div style={{ fontSize:9, fontWeight:800, color:'#0D1F2D' }}>Calendar preview</div><div style={{ fontSize:7.5, color:'#f97316', fontWeight:700 }}>Illustrative only</div></div>
       </div>
     </div>
   );
 }
 
-/* ══════════════════════════════════════════════════════════
-   VISUAL 3 ─ PAYROLL: Compact app-style card
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   VISUAL 3 â”€ PAYROLL: Compact app-style card
    Proportions match the HeroDashboard density & padding
-══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 function PayrollVisual() {
   const [animDone, setAnimDone] = useState(false);
   const [step, setStep] = useState(0);
@@ -568,12 +568,12 @@ function PayrollVisual() {
     return ()=>{ clearTimeout(t); clearInterval(a); };
   },[]);
 
-  const steps = ['Calculating','Verifying','Processing','Complete ✓'];
+  const steps = ['Calculating','Verifying','Processing','Complete âœ“'];
   const breakdown = [
-    { l:'Basic Salary',    v:'₹3,00,000', pct:72, c:'#818cf8' },
-    { l:'HRA & Allowances',v:'₹72,000',  pct:17, c:'#00C2A8' },
-    { l:'Bonus',           v:'₹43,000',  pct:10, c:'#FF6B35' },
-    { l:'Deductions',      v:'₹15,000',  pct: 3, c:'#ef4444' },
+    { l:'Basic Salary',    v:'â‚¹3,00,000', pct:72, c:'#818cf8' },
+    { l:'HRA & Allowances',v:'â‚¹72,000',  pct:17, c:'#00C2A8' },
+    { l:'Bonus',           v:'â‚¹43,000',  pct:10, c:'#FF6B35' },
+    { l:'Deductions',      v:'â‚¹15,000',  pct: 3, c:'#ef4444' },
   ];
 
   return (
@@ -583,9 +583,9 @@ function PayrollVisual() {
           <div style={{ position:'absolute',top:-16,right:-16,width:60,height:60,borderRadius:'50%',background:'rgba(255,107,53,.1)' }}/>
           <div style={{ display:'flex', alignItems:'flex-start', justifyContent:'space-between', marginBottom:10 }}>
             <div>
-              <div style={{ fontSize:7, color:'#6b7280', fontWeight:700, textTransform:'uppercase', letterSpacing:'.08em', marginBottom:2 }}>March 2026 · Payroll Run</div>
-              <div className="fd" style={{ fontSize:24, fontWeight:900, color:'#fff', lineHeight:1 }}>₹4,15,000</div>
-              <div style={{ fontSize:10, color:'#00A896', fontWeight:700, marginTop:4 }}>↑ ₹12,000 from Feb</div>
+              <div style={{ fontSize:7, color:'#6b7280', fontWeight:700, textTransform:'uppercase', letterSpacing:'.08em', marginBottom:2 }}>March 2026 Â· Payroll Run</div>
+              <div className="fd" style={{ fontSize:24, fontWeight:900, color:'#fff', lineHeight:1 }}>â‚¹4,15,000</div>
+              <div style={{ fontSize:10, color:'#00A896', fontWeight:700, marginTop:4 }}>â†‘ â‚¹12,000 from Feb</div>
             </div>
             <div style={{ position:'relative', width:46, height:46, flexShrink:0 }}>
               <svg viewBox="0 0 38 38" style={{ width:46, height:46, transform:'rotate(-90deg)' }}>
@@ -631,7 +631,7 @@ function PayrollVisual() {
               <div style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:6, marginBottom:8 }}>
                 {[['PF','#e8fdf7','#00A896'],['TDS','#fff7ed','#FF6B35'],['ESI','#f0fdf4','#16a34a'],['Salary','#f0f9ff','#0284c7']].map(([b,bg,c])=>(
                   <div key={b} style={{ background:bg, borderRadius:9, padding:'7px 6px', textAlign:'center', border:`1px solid ${c}22` }}>
-                    <div style={{ fontSize:11, fontWeight:900, color:c }}>✓</div>
+                    <div style={{ fontSize:11, fontWeight:900, color:c }}>âœ“</div>
                     <div style={{ fontSize:8, fontWeight:700, color:c, marginTop:1 }}>{b}</div>
                   </div>
                 ))}
@@ -649,25 +649,25 @@ function PayrollVisual() {
             </div>
           </div>
           <button style={{ width:'100%', padding:'10px 0', borderRadius:10, fontWeight:800, fontSize:11, background:'linear-gradient(135deg,#FF6B35,#FF5722)', color:'#fff', border:'none', cursor:'pointer', boxShadow:'0 4px 16px rgba(255,107,53,.35)', letterSpacing:'.02em' }}>
-            ⚡ Release All Payments →
+            âš¡ Release All Payments â†’
           </button>
         </div>
       </div>
       <div style={{ position:'absolute', top:-12, right:-16, background:'linear-gradient(135deg,#818cf8,#6366f1)', borderRadius:11, padding:'6px 10px', boxShadow:'0 6px 20px rgba(99,102,241,.35)', display:'flex', alignItems:'center', gap:6, animation:'floatY2 4s ease-in-out infinite 0.8s' }}>
-        <span style={{ fontSize:13 }}>📑</span>
-        <div><div style={{ fontSize:9, fontWeight:800, color:'#fff' }}>TDS Auto-Filed</div><div style={{ fontSize:7.5, color:'rgba(255,255,255,.7)', fontWeight:700 }}>₹58,800 this month</div></div>
+        <span style={{ fontSize:13 }}>ðŸ“‘</span>
+        <div><div style={{ fontSize:9, fontWeight:800, color:'#fff' }}>TDS Auto-Filed</div><div style={{ fontSize:7.5, color:'rgba(255,255,255,.7)', fontWeight:700 }}>â‚¹58,800 this month</div></div>
       </div>
       <div style={{ position:'absolute', bottom:-12, left:-16, background:'#fff', borderRadius:11, padding:'6px 10px', boxShadow:'0 6px 20px rgba(0,0,0,.12)', border:'1px solid #f0f0f0', display:'flex', alignItems:'center', gap:6, animation:'floatY2 4s ease-in-out infinite 2s' }}>
-        <span style={{ fontSize:13 }}>📧</span>
+        <span style={{ fontSize:13 }}>ðŸ“§</span>
         <div><div style={{ fontSize:9, fontWeight:800, color:'#0D1F2D' }}>14 Payslips Sent</div><div style={{ fontSize:7.5, color:'#00C2A8', fontWeight:700 }}>All inboxes updated</div></div>
       </div>
     </div>
   );
 }
 
-/* ══════════════════════════════════════════════════════════
-   VISUAL 4 ─ FACE RECOGNITION
-══════════════════════════════════════════════════════════ */
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   VISUAL 4 â”€ FACE RECOGNITION
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 function MobileVisual() {
   const [secs, setSecs] = useState(23531);
   const [chartTick, setChartTick] = useState(0);
@@ -701,7 +701,7 @@ function MobileVisual() {
                 <div style={{ fontSize:7,color:'#6b7280',fontWeight:600 }}>Monthly Headcount</div>
                 <div style={{ display:'flex',alignItems:'flex-end',gap:6,marginTop:2 }}>
                   <div className="fd" style={{ fontSize:22,fontWeight:900,color:'#00C2A8',lineHeight:1 }}>124</div>
-                  <div style={{ fontSize:8,color:'#34d399',fontWeight:700,marginBottom:2 }}>↑ +3 this month</div>
+                  <div style={{ fontSize:8,color:'#34d399',fontWeight:700,marginBottom:2 }}>â†‘ +3 this month</div>
                 </div>
               </div>
               <div style={{ background:'rgba(255,255,255,.03)',borderRadius:10,padding:'8px 10px' }}>
@@ -739,9 +739,9 @@ function MobileVisual() {
               </div>
             </div>
             <div style={{ margin:'7px 8px 6px',borderRadius:11,padding:'9px 10px',background:'linear-gradient(135deg,#FF6B35,#FF5722)',boxShadow:'0 4px 14px rgba(255,107,53,.4)' }}>
-              <div style={{ fontSize:7,color:'rgba(255,255,255,.8)',fontWeight:700 }}>Good morning 👋</div>
+              <div style={{ fontSize:7,color:'rgba(255,255,255,.8)',fontWeight:700 }}>Good morning ðŸ‘‹</div>
               <div className="fd" style={{ fontSize:13,color:'#fff',fontWeight:900,marginTop:1 }}>Kumar</div>
-              <div style={{ fontSize:7,color:'rgba(255,255,255,.65)',marginTop:1 }}>Design Lead · Thursday</div>
+              <div style={{ fontSize:7,color:'rgba(255,255,255,.65)',marginTop:1 }}>Design Lead Â· Thursday</div>
             </div>
             <div style={{ display:'grid',gridTemplateColumns:'1fr 1fr',gap:5,padding:'0 8px 6px' }}>
               <div style={{ background:'#edfcf8',borderRadius:10,padding:'7px 8px',border:'1px solid #b2f0e8' }}>
@@ -760,9 +760,9 @@ function MobileVisual() {
               </div>
             </div>
             <div style={{ padding:'0 8px 6px' }}>
-              <button style={{ width:'100%',background:'linear-gradient(135deg,#FF6B35,#FF5722)',color:'#fff',fontWeight:800,fontSize:9,padding:'8px 0',borderRadius:10,border:'none',cursor:'pointer' }}>⏹ Stop Work</button>
+              <button style={{ width:'100%',background:'linear-gradient(135deg,#FF6B35,#FF5722)',color:'#fff',fontWeight:800,fontSize:9,padding:'8px 0',borderRadius:10,border:'none',cursor:'pointer' }}>â¹ Stop Work</button>
             </div>
-            {[['📅','Apply Leave','#edfcf8','#00C2A8'],['₹','Payslip','#f5f3ff','#818cf8'],['📊','Attendance','#fff7ed','#FF6B35'],['👥','My Team','#f0fdf4','#16a34a']].map(([ic,lb,bg,c])=>(
+            {[['ðŸ“…','Apply Leave','#edfcf8','#00C2A8'],['â‚¹','Payslip','#f5f3ff','#818cf8'],['ðŸ“Š','Attendance','#fff7ed','#FF6B35'],['ðŸ‘¥','My Team','#f0fdf4','#16a34a']].map(([ic,lb,bg,c])=>(
               <div key={lb} style={{ display:'flex',alignItems:'center',justifyContent:'space-between',background:'#fff',margin:'0 8px 4px',borderRadius:9,padding:'5px 8px',border:'1px solid #f3f4f6' }}>
                 <div style={{ display:'flex',alignItems:'center',gap:7 }}>
                   <div style={{ width:21,height:21,borderRadius:6,background:bg,display:'flex',alignItems:'center',justifyContent:'center',fontSize:9 }}>{ic}</div>
@@ -784,8 +784,8 @@ function MobileVisual() {
             </div>
             <div style={{ padding:'9px 10px 0' }}>
               <div style={{ background:'#fff',borderRadius:8,padding:'5px 8px',display:'flex',alignItems:'center',gap:4,border:'1px solid #e5e7eb',marginBottom:9 }}>
-                <span style={{ fontSize:8,color:'#9ca3af' }}>🔍</span>
-                <span style={{ fontSize:8,color:'#d1d5db' }}>Search employees…</span>
+                <span style={{ fontSize:8,color:'#9ca3af' }}>ðŸ”</span>
+                <span style={{ fontSize:8,color:'#d1d5db' }}>Search employeesâ€¦</span>
               </div>
               <div style={{ fontSize:7,fontWeight:700,color:'#374151',textTransform:'uppercase',letterSpacing:'.06em',marginBottom:7 }}>Org Chart</div>
               <div style={{ display:'flex',justifyContent:'center',marginBottom:6 }}>
@@ -823,9 +823,9 @@ function MobileVisual() {
   );
 }
 
-/* ══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    FEATURE CARD
-══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 function FeatureCard({ title, description, icon, id }) {
   return (
     <Link to={`/features/${id}`} className="group relative p-6 rounded-2xl bg-white border border-gray-100 shadow-sm overflow-hidden block transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-orange-100/60 hover:border-orange-200">
@@ -834,15 +834,15 @@ function FeatureCard({ title, description, icon, id }) {
         <div className="w-12 h-12 rounded-xl flex items-center justify-center text-2xl mb-4 bg-gray-50 border border-gray-100 group-hover:bg-gradient-to-br group-hover:from-[#FF6B35] group-hover:to-[#FF8C5A] group-hover:border-transparent group-hover:shadow-lg group-hover:shadow-orange-200 transition-all duration-300">{icon}</div>
         <h3 className="fd font-bold text-[#0D1F2D] text-[15px] mb-1.5 group-hover:text-[#FF6B35] transition-colors">{title}</h3>
         <p className="text-sm text-gray-500 leading-relaxed">{description}</p>
-        <div className="mt-3 flex items-center gap-1 text-xs font-bold text-[#FF6B35] opacity-0 group-hover:opacity-100 transition-opacity">Learn more →</div>
+        <div className="mt-3 flex items-center gap-1 text-xs font-bold text-[#FF6B35] opacity-0 group-hover:opacity-100 transition-opacity">Learn more â†’</div>
       </div>
     </Link>
   );
 }
 
-/* ══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    PAGE
-══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 export default function HomePage() {
   const [scrolled, setScrolled] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -860,18 +860,18 @@ export default function HomePage() {
   };
 
   const ticker=[
-    {icon:"⚡",label:"Simpler Payroll Workflows"},{icon:"🧠",label:"Clear HR Insights"},
-    {icon:"🕐",label:"One-Click Attendance"},{icon:"🌿",label:"Paperless Onboarding"},
-    {icon:"📊",label:"Live Workforce Analytics"},{icon:"🔐",label:"Bank-Grade Security"},
-    {icon:"📲",label:"iOS & Android App"},{icon:"🎯",label:"OKR & Goal Alignment"},
-    {icon:"🤝",label:"Dedicated HR Expert"},{icon:"🌏",label:"Pan-India Compliance"},
+    {icon:"âš¡",label:"Simpler Payroll Workflows"},{icon:"ðŸ§ ",label:"Clear HR Insights"},
+    {icon:"ðŸ•",label:"One-Click Attendance"},{icon:"ðŸŒ¿",label:"Paperless Onboarding"},
+    {icon:"ðŸ“Š",label:"Live Workforce Analytics"},{icon:"ðŸ”",label:"Bank-Grade Security"},
+    {icon:"ðŸ“²",label:"iOS & Android App"},{icon:"ðŸŽ¯",label:"OKR & Goal Alignment"},
+    {icon:"ðŸ¤",label:"Dedicated HR Expert"},{icon:"ðŸŒ",label:"Pan-India Compliance"},
   ];
 
   return (
     <div className="min-h-screen flex flex-col text-[#0D1F2D] overflow-x-hidden" style={{ backgroundColor:'#F7F8FA' }}>
       <style>{CSS}</style>
 
-      {/* ══ NAVBAR ══ */}
+      {/* â•â• NAVBAR â•â• */}
       <header className={`fixed top-0 left-0 w-full z-[100] transition-all duration-300 ${scrolled?'bg-white/97 backdrop-blur-2xl border-b border-gray-100 shadow-[0_2px_24px_rgba(0,0,0,.07)]':'bg-white/90 backdrop-blur-md border-b border-gray-100/80'}`}>
         <div className="h-8 flex items-center justify-center bg-[#0D1F2D] px-4 text-center text-[11px] font-semibold tracking-wide text-white">Smarter workforce management starts with SamayaHR.</div>
         <nav className="flex w-full items-center px-4 sm:px-8 lg:px-14 h-[70px] gap-2">
@@ -889,14 +889,14 @@ export default function HomePage() {
                   <div className="flex items-end justify-between px-2 mb-4"><div><p className="text-[10px] font-bold uppercase tracking-[.18em] text-[#FF6B35] mb-1">SamayaHR Platform</p><p className="text-[15px] font-extrabold text-[#0D1F2D]">Everything your people team needs</p></div><span className="text-[10px] font-semibold text-gray-400">CORE MODULES</span></div>
                   <div className="grid grid-cols-2 gap-1">
                     {[
-                      {href:"/features/attendance",icon:"⏱️",col:"bg-amber-50",ic:"text-amber-600",title:"Time & Attendance",sub:"Clock-ins, shifts, timesheets"},
-                      {href:"/features/payroll",icon:"💸",col:"bg-teal-50",ic:"text-teal-600",title:"Payroll & Compliance",sub:"Salaries, TDS, payslips"},
-                      {href:"/features/leave-management",icon:"🏖️",col:"bg-sky-50",ic:"text-sky-500",title:"Leave Management",sub:"Apply, approve, track leaves"},
-                      {href:"/features/employee-dashboard",icon:"👥",col:"bg-violet-50",ic:"text-violet-500",title:"Employee Directory",sub:"Profiles, org chart, docs"},
-                      {href:"/features/analytics",icon:"📈",col:"bg-orange-50",ic:"text-orange-500",title:"Analytics & Reports",sub:"Insights, exports, dashboards"},
-                      {href:"/features/onboarding",icon:"🚀",col:"bg-rose-50",ic:"text-rose-500",title:"Onboarding & Offboarding",sub:"Digital joining, exit flows"},
-                      {href:"/features/mobile",icon:"📱",col:"bg-green-50",ic:"text-green-600",title:"Mobile App",sub:"iOS & Android, offline mode"},
-                      {href:"/features/security",icon:"🔐",col:"bg-slate-50",ic:"text-slate-600",title:"Security & Roles",sub:"2FA, permissions, audit log"},
+                      {href:"/features/attendance",icon:"â±ï¸",col:"bg-amber-50",ic:"text-amber-600",title:"Time & Attendance",sub:"Clock-ins, shifts, timesheets"},
+                      {href:"/features/payroll",icon:"ðŸ’¸",col:"bg-teal-50",ic:"text-teal-600",title:"Payroll & Compliance",sub:"Salaries, TDS, payslips"},
+                      {href:"/features/leave-management",icon:"ðŸ–ï¸",col:"bg-sky-50",ic:"text-sky-500",title:"Leave Management",sub:"Apply, approve, track leaves"},
+                      {href:"/features/employee-dashboard",icon:"ðŸ‘¥",col:"bg-violet-50",ic:"text-violet-500",title:"Employee Directory",sub:"Profiles, org chart, docs"},
+                      {href:"/features/analytics",icon:"ðŸ“ˆ",col:"bg-orange-50",ic:"text-orange-500",title:"Analytics & Reports",sub:"Insights, exports, dashboards"},
+                      {href:"/features/onboarding",icon:"ðŸš€",col:"bg-rose-50",ic:"text-rose-500",title:"Onboarding & Offboarding",sub:"Digital joining, exit flows"},
+                      {href:"/features/mobile",icon:"ðŸ“±",col:"bg-green-50",ic:"text-green-600",title:"Mobile App",sub:"iOS & Android, offline mode"},
+                      {href:"/features/security",icon:"ðŸ”",col:"bg-slate-50",ic:"text-slate-600",title:"Security & Roles",sub:"2FA, permissions, audit log"},
                     ].map(s=>(
                       <Link key={s.href} to={s.href} className="flex items-center gap-3 p-3.5 rounded-2xl border border-transparent hover:border-orange-100 hover:bg-gradient-to-r hover:from-orange-50/80 hover:to-white transition-all duration-200 group/item">
                         <div className={`w-9 h-9 rounded-xl ${s.col} ${s.ic} flex items-center justify-center text-lg shrink-0 group-hover/item:bg-[#FF6B35] group-hover/item:text-white transition-all duration-200`}>{s.icon}</div>
@@ -906,7 +906,7 @@ export default function HomePage() {
                   </div>
                   <div className="mt-3 pt-3 border-t border-gray-100 flex items-center justify-between px-2">
                     <span className="text-xs text-gray-400">Free for up to 10 employees</span>
-                    <Link to="/features" className="text-xs font-bold text-[#FF6B35] hover:underline">View all →</Link>
+                    <Link to="/features" className="text-xs font-bold text-[#FF6B35] hover:underline">View all â†’</Link>
                   </div>
                 </div>
               </div>
@@ -918,8 +918,8 @@ export default function HomePage() {
               <div className="absolute top-full -left-2 pt-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-2 group-hover:translate-y-0 z-50">
                 <div className="w-[600px] grid grid-cols-[1fr_1fr] gap-5 bg-white rounded-[24px] shadow-[0_24px_70px_rgba(13,31,45,.20)] border border-gray-100 p-5 ring-1 ring-[#0D1F2D]/[.04]">
                   <div>
-                    <div className="flex items-center justify-between px-2 mb-3"><p className="text-[10px] font-extrabold uppercase tracking-[.16em] text-gray-400">By team size</p><span className="text-[10px] font-semibold text-gray-300">01 � 03</span></div>
-                    {[{href:"/solutions/startups",icon:"🌱",title:"Startups",sub:"1�50 employees"},{href:"/solutions/smb",icon:"🏢",title:"Small Business",sub:"50�500 employees"},{href:"/solutions/enterprise",icon:"🏛️",title:"Enterprise",sub:"500+ employees"}].map(s=>(
+                    <div className="flex items-center justify-between px-2 mb-3"><p className="text-[10px] font-extrabold uppercase tracking-[.16em] text-gray-400">By team size</p><span className="text-[10px] font-semibold text-gray-300">01 ï¿½ 03</span></div>
+                    {[{href:"/solutions/startups",icon:"ðŸŒ±",title:"Startups",sub:"1ï¿½50 employees"},{href:"/solutions/smb",icon:"ðŸ¢",title:"Small Business",sub:"50ï¿½500 employees"},{href:"/solutions/enterprise",icon:"ðŸ›ï¸",title:"Enterprise",sub:"500+ employees"}].map(s=>(
                       <Link key={s.href} to={s.href} className="flex items-center gap-3 p-3 rounded-2xl hover:bg-orange-50 transition-all group/item">
                         <span className="w-10 h-10 rounded-xl bg-gray-50 border border-gray-100 flex items-center justify-center text-lg group-hover/item:bg-orange-100 group-hover/item:border-orange-200 transition-all">{s.icon}</span>
                         <div className="flex-1"><div className="text-[13px] font-bold text-[#0D1F2D] group-hover/item:text-[#FF6B35]">{s.title}</div><div className="text-[11px] text-gray-400 mt-0.5">{s.sub}</div></div>
@@ -935,7 +935,7 @@ export default function HomePage() {
                       <p className="text-[11px] text-white/60 mt-2 relative">Purpose-built workflows for growing Indian businesses.</p>
                     </div>
                     <div className="pt-3">
-                      {[{href:"/solutions/tech",icon:"💻",title:"Technology"},{href:"/solutions/retail",icon:"🛍️",title:"Retail & FMCG"},{href:"/solutions/healthcare",icon:"🏥",title:"Healthcare"}].map(s=>(
+                      {[{href:"/solutions/tech",icon:"ðŸ’»",title:"Technology"},{href:"/solutions/retail",icon:"ðŸ›ï¸",title:"Retail & FMCG"},{href:"/solutions/healthcare",icon:"ðŸ¥",title:"Healthcare"}].map(s=>(
                         <Link key={s.href} to={s.href} className="inline-flex items-center gap-2 mr-2 mb-2 px-3 py-2 rounded-xl bg-gray-50 hover:bg-orange-50 text-[11px] font-semibold text-gray-600 hover:text-[#FF6B35] transition-colors"><span>{s.icon}</span>{s.title}</Link>
                       ))}
                     </div>
@@ -951,7 +951,7 @@ export default function HomePage() {
               </button>
               <div className="absolute top-full -left-2 pt-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-2 group-hover:translate-y-0 z-50">
                 <div className="w-[300px] bg-white rounded-[24px] shadow-[0_24px_70px_rgba(13,31,45,.18)] border border-white p-4 ring-1 ring-[#0D1F2D]/[.04]">
-                  {[["📖","Documentation","/docs"],["📝","HR Blog","/blog"],["🎓","Learning Hub","/academy"],["💡","Help & Support","/help-center"],["📣","What's New","/changelog"]].map(([icon,label,href])=>(
+                  {[["ðŸ“–","Documentation","/docs"],["ðŸ“","HR Blog","/blog"],["ðŸŽ“","Learning Hub","/academy"],["ðŸ’¡","Help & Support","/help-center"],["ðŸ“£","What's New","/changelog"]].map(([icon,label,href])=>(
                     <Link key={href} to={href} className="flex items-center gap-3 p-3.5 rounded-2xl border border-transparent hover:border-orange-100 hover:bg-gradient-to-r hover:from-orange-50/80 hover:to-white transition-all duration-200 group/item">
                       <span className="w-8 h-8 rounded-xl bg-gray-50 flex items-center justify-center text-base group-hover/item:bg-orange-50 transition-all">{icon}</span>
                       <span className="text-sm font-medium text-gray-700 group-hover/item:text-[#FF6B35]">{label}</span>
@@ -979,7 +979,7 @@ export default function HomePage() {
           <div className="max-w-2xl mx-auto px-6 py-4">
             <div className="flex items-center bg-gray-50 border border-gray-200 rounded-xl px-4 gap-2 focus-within:border-orange-300 focus-within:bg-white transition-all">
               <svg className="w-4 h-4 text-gray-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/></svg>
-              <input type="text" placeholder="Search features, payroll, attendance…" className="flex-1 py-3 bg-transparent text-[#0D1F2D] outline-none placeholder:text-gray-400 text-sm" autoFocus={searchOpen}/>
+              <input type="text" placeholder="Search features, payroll, attendanceâ€¦" className="flex-1 py-3 bg-transparent text-[#0D1F2D] outline-none placeholder:text-gray-400 text-sm" autoFocus={searchOpen}/>
               <kbd className="text-[10px] text-gray-400 border border-gray-200 rounded px-1.5 py-0.5 font-mono">ESC</kbd>
             </div>
           </div>
@@ -993,7 +993,7 @@ export default function HomePage() {
             ))}
             <div className="pt-3 border-t border-gray-100 flex flex-col gap-2">
               <Link to="/login" className="w-full text-center py-2.5 rounded-xl text-sm font-bold text-[#0D1F2D] border-2 border-gray-200">Sign in</Link>
-              <Link to="/signup" className="w-full text-center py-2.5 rounded-xl text-sm font-bold text-white coral-btn">Start Free →</Link>
+              <Link to="/signup" className="w-full text-center py-2.5 rounded-xl text-sm font-bold text-white coral-btn">Start Free â†’</Link>
             </div>
           </div>
         </div>
@@ -1001,7 +1001,7 @@ export default function HomePage() {
 
       <main className="flex-1 pt-[102px]">
 
-        {/* ═══ HERO ════════════════════════════════════ */}
+        {/* â•â•â• HERO â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <section className="relative isolate w-full min-w-0 overflow-hidden bg-[#070d1a] px-6 pb-20 pt-14">
           <img src="/assets/homepage/samayahr_hero_wide.jpg" alt="" aria-hidden="true" fetchPriority="high" className="absolute inset-0 z-0 h-full w-full object-cover object-right" />
           <div aria-hidden="true" className="absolute inset-0 z-0 bg-slate-950/70 md:hidden" />
@@ -1020,10 +1020,10 @@ export default function HomePage() {
                 ))}
               </div>
               <h1 className="fd text-4xl sm:text-5xl lg:text-[58px] font-black tracking-tight text-white mb-5 leading-[1.04]">
-                <span className="g-coral">Where HR meets simplicity</span>
+                <span className="g-coral">SamayaHR HR Management &amp; Employee Management Software</span>
               </h1>
               <p className="mx-auto w-full min-w-0 max-w-lg text-[17px] text-white/80 mb-9 leading-relaxed lg:mx-0">
-                Payroll, attendance, leaves &amp; compliance — all in one place, built for India.
+                Payroll, attendance, leaves &amp; compliance â€” all in one place, built for India.
               </p>
               <div className="flex flex-col sm:flex-row justify-center lg:justify-start gap-3">
                 <Link to="/demo" className="coral-btn inline-flex items-center justify-center gap-2 rounded-xl px-8 py-4 text-sm font-bold text-white">
@@ -1032,30 +1032,30 @@ export default function HomePage() {
               </div>
               <p className="text-xs text-white/60 mt-4 flex items-center gap-1.5 justify-center lg:justify-start">
                 <svg className="w-3.5 h-3.5 text-teal-500" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
-                Setup under 5 minutes · No credit card needed
+                Setup under 5 minutes Â· No credit card needed
               </p>
             </div>
           </div>
         </section>
 
-        {/* ═══ TICKER ═══════════════════════════════════ */}
+        {/* â•â•â• TICKER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <section className="py-4 bg-white border-y border-gray-100 overflow-hidden ticker-mask">
           <div className="flex whitespace-nowrap" style={{ animation:'ticker 30s linear infinite' }}>
             {[...ticker,...ticker].map((item,i)=>(
               <div key={i} className="flex items-center gap-2.5 px-6 shrink-0">
                 <span className="text-base">{item.icon}</span>
                 <span className="text-sm font-semibold text-gray-600 whitespace-nowrap">{item.label}</span>
-                <span className="ml-6 text-gray-200">◆</span>
+                <span className="ml-6 text-gray-200">â—†</span>
               </div>
             ))}
           </div>
         </section>
 
-        {/* ═══ ATTENDANCE ════════════════════════════════ */}
+        {/* â•â•â• ATTENDANCE â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <section className="py-16 bg-white overflow-hidden">
           <div className="mx-auto w-full max-w-[1600px] px-6 lg:flex lg:items-center lg:gap-14">
             <div className="lg:w-[340px] shrink-0 mb-10 lg:mb-0">
-              <Pill c="⏰ Smart Attendance" />
+              <Pill c="â° Smart Attendance" />
               <h2 className="fd text-3xl md:text-4xl font-black text-[#0D1F2D] mt-4 mb-3 leading-tight">
                 Know who's in, out<br />&amp; on the clock.
               </h2>
@@ -1066,9 +1066,9 @@ export default function HomePage() {
                 <Li c="Overtime auto-linked to payroll" />
                 <Li c="Instant regularisation approvals" />
               </ul>
-              <Link to="/solutions/attendance" className="inline-flex items-center gap-2 text-[#FF6B35] font-bold text-sm hover:gap-3 transition-all">Explore Attendance →</Link>
+              <Link to="/solutions/attendance" className="inline-flex items-center gap-2 text-[#FF6B35] font-bold text-sm hover:gap-3 transition-all">Explore Attendance â†’</Link>
             </div>
-            {/* RIGHT: AttendanceVisual — same slot, same size, new design */}
+            {/* RIGHT: AttendanceVisual â€” same slot, same size, new design */}
             <div className="flex-1 relative min-w-0" style={{ paddingTop:16, paddingBottom:16 }}>
               <div className="absolute -bottom-6 -right-6 w-48 h-48 bg-orange-100 rounded-full blur-3xl opacity-30 -z-10"/>
               <div className="absolute -top-6 -left-6 w-40 h-40 bg-teal-100 rounded-full blur-3xl opacity-20 -z-10"/>
@@ -1077,11 +1077,11 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* ═══ STATS LIGHT ═══════════════════════════════ */}
+        {/* â•â•â• STATS LIGHT â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <section className="py-8" style={{ backgroundColor:'#F7F8FA' }}>
           <div className="mx-auto w-full max-w-[1600px] px-6">
             <div className="grid md:grid-cols-3 gap-4">
-              {[["👥","Employee records","Profiles, teams and documents"],["⏱️","Attendance","Daily check-ins and history"],["📄","HR workflows","Leave and payroll tasks"]].map(([ic,v,l])=>(
+              {[["ðŸ‘¥","Employee records","Profiles, teams and documents"],["â±ï¸","Attendance","Daily check-ins and history"],["ðŸ“„","HR workflows","Leave and payroll tasks"]].map(([ic,v,l])=>(
                 <div key={v} className="bg-white rounded-2xl border border-gray-100 shadow-sm p-5 flex flex-col gap-4 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
                   <div className="text-2xl w-8 h-8 flex items-center justify-center bg-orange-50 rounded-xl group-hover:bg-gradient-to-br group-hover:from-[#FF6B35] group-hover:to-[#FF8C5A] group-hover:shadow-lg transition-all duration-300">{ic}</div>
                   <div>
@@ -1094,11 +1094,11 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* ═══ PAYROLL ════════════════════════════════════ */}
+        {/* â•â•â• PAYROLL â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <section className="py-16 bg-white border-y border-gray-100 overflow-hidden">
           <div className="mx-auto w-full max-w-[1600px] px-6 lg:flex lg:items-center lg:flex-row-reverse lg:gap-14">
             <div className="lg:w-[340px] shrink-0 mb-10 lg:mb-0">
-              <Pill c="💸 Payroll & Compliance" />
+              <Pill c="ðŸ’¸ Payroll & Compliance" />
               <h2 className="fd text-3xl md:text-4xl font-black text-[#0D1F2D] mt-4 mb-3 leading-tight">
                 Payday in minutes,<br />not a marathon.
               </h2>
@@ -1109,7 +1109,7 @@ export default function HomePage() {
                 <Li c="Configurable CTC structures" />
                 <Li c="Signed payslips to every inbox" />
               </ul>
-              <Link to="/solutions/payroll" className="inline-flex items-center gap-2 text-[#FF6B35] font-bold text-sm hover:gap-3 transition-all">Explore Payroll →</Link>
+              <Link to="/solutions/payroll" className="inline-flex items-center gap-2 text-[#FF6B35] font-bold text-sm hover:gap-3 transition-all">Explore Payroll â†’</Link>
             </div>
             <div className="flex-1 relative min-w-0" style={{ paddingTop:16, paddingBottom:16 }}>
               <div className="absolute -bottom-6 -left-6 w-48 h-48 bg-teal-100 rounded-full blur-3xl opacity-30 -z-10"/>
@@ -1118,7 +1118,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* ═══ FACE RECOGNITION ══════════════════════════ */}
+        {/* â•â•â• FACE RECOGNITION â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <section className="py-8 overflow-hidden" style={{ backgroundColor:'#F7F8FA' }}>
           <div className="mx-auto w-full max-w-[1600px] px-6 lg:flex lg:items-center lg:gap-16">
             <div className="flex-1 mb-12 lg:mb-0 flex justify-center"><img src="/assets/homepage/attendance-team.jpg" alt="Colleagues working together in a modern office" loading="lazy" className="w-full max-w-2xl h-[340px] md:h-[440px] object-cover rounded-3xl shadow-xl" /></div>
@@ -1134,16 +1134,16 @@ export default function HomePage() {
                 <Li c="Manager review and regularisation" />
                 <Li c="Attendance information in one place" />
               </ul>
-              <Link to="/solutions/bookdemo" className="coral-btn inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-bold text-white">Watch it Live →</Link>
+              <Link to="/solutions/bookdemo" className="coral-btn inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-bold text-white">Watch it Live â†’</Link>
             </div>
           </div>
         </section>
 
-        {/* ═══ DARK NUMBERS ═══════════════════════════════ */}
+        {/* â•â•â• DARK NUMBERS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <section className="py-5" style={{ background:'linear-gradient(135deg,#0D1F2D 0%,#162639 50%,#0D1F2D 100%)' }}>
           <div className="mx-auto w-full max-w-[1600px] px-6">
             <div className="grid md:grid-cols-3 gap-0 divide-y md:divide-y-0 md:divide-x divide-white/10">
-              {[["👥","People","Employee records"],["⏱️","Attendance","Daily check-ins"],["📄","Workflows","Leave and payroll"]].map(([ic,v,l])=>(
+              {[["ðŸ‘¥","People","Employee records"],["â±ï¸","Attendance","Daily check-ins"],["ðŸ“„","Workflows","Leave and payroll"]].map(([ic,v,l])=>(
                 <div key={l} className="p-10 text-center">
                   <div className="text-2xl mb-2">{ic}</div>
                   <p className="fd text-2xl font-black mb-1 g-coral">{v}</p>
@@ -1154,24 +1154,24 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* ═══ AUTOMATION ════════════════════════════════ */}
+        {/* â•â•â• AUTOMATION â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <section className="py-20 bg-white overflow-hidden">
           <div className="mx-auto w-full max-w-[1600px] px-6 lg:flex lg:items-center lg:gap-16">
             <div className="flex-1 mb-12 lg:mb-0">
-              <Pill c="⚡ Workflow Automation" />
+              <Pill c="âš¡ Workflow Automation" />
               <h2 className="fd text-3xl md:text-4xl font-black text-[#0D1F2D] mt-5 mb-4 leading-tight">
                 Your HR deserves<br /><span className="g-teal">a smarter co-pilot.</span>
               </h2>
-              <p className="text-gray-500 mb-8 text-[16px] leading-relaxed max-w-md">No-code workflows — from onboarding emails to payroll reminders, fully automated.</p>
-              <Link to="/signup" className="coral-btn inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-bold text-white">Automate Your HR →</Link>
+              <p className="text-gray-500 mb-8 text-[16px] leading-relaxed max-w-md">No-code workflows â€” from onboarding emails to payroll reminders, fully automated.</p>
+              <Link to="/signup" className="coral-btn inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-bold text-white">Automate Your HR â†’</Link>
             </div>
             <div className="flex-1 relative h-72 flex items-center justify-center">
               <div className="relative w-full max-w-md">
                 {[
-                  {pos:"absolute top-0 right-8",   delay:"0s",  icon:"👥",title:"Team Directory",   bg:"bg-orange-50",ic:"bg-orange-100"},
-                  {pos:"absolute top-16 left-0",   delay:"1s",  icon:"⚙️",title:"Flow Triggered",    bg:"bg-teal-50",  ic:"bg-teal-100"},
-                  {pos:"absolute bottom-0 right-0",delay:"2s",  icon:"📅",title:"Leave Approved",    bg:"bg-blue-50",  ic:"bg-blue-100"},
-                  {pos:"absolute bottom-12 left-8",delay:"3s",  icon:"📋",title:"Payroll Processed", bg:"bg-purple-50",ic:"bg-purple-100"},
+                  {pos:"absolute top-0 right-8",   delay:"0s",  icon:"ðŸ‘¥",title:"Team Directory",   bg:"bg-orange-50",ic:"bg-orange-100"},
+                  {pos:"absolute top-16 left-0",   delay:"1s",  icon:"âš™ï¸",title:"Flow Triggered",    bg:"bg-teal-50",  ic:"bg-teal-100"},
+                  {pos:"absolute bottom-0 right-0",delay:"2s",  icon:"ðŸ“…",title:"Leave Approved",    bg:"bg-blue-50",  ic:"bg-blue-100"},
+                  {pos:"absolute bottom-12 left-8",delay:"3s",  icon:"ðŸ“‹",title:"Payroll Processed", bg:"bg-purple-50",ic:"bg-purple-100"},
                 ].map(c=>(
                   <div key={c.title} className={`${c.pos} ${c.bg} rounded-2xl shadow-xl border border-white px-4 py-3 flex items-center gap-3`} style={{ animation:`floatY 5s ease-in-out infinite ${c.delay}` }}>
                     <div className={`w-8 h-8 rounded-xl ${c.ic} flex items-center justify-center text-lg`}>{c.icon}</div>
@@ -1179,34 +1179,34 @@ export default function HomePage() {
                   </div>
                 ))}
                 <div className="flex items-center justify-center">
-                  <div className="w-24 h-24 rounded-full flex items-center justify-center text-5xl shadow-2xl border-4 border-white" style={{ background:'linear-gradient(135deg,#e8fdf7,#fff3ee)' }}>🧑‍💼</div>
+                  <div className="w-24 h-24 rounded-full flex items-center justify-center text-5xl shadow-2xl border-4 border-white" style={{ background:'linear-gradient(135deg,#e8fdf7,#fff3ee)' }}>ðŸ§‘â€ðŸ’¼</div>
                 </div>
               </div>
             </div>
           </div>
         </section>
 
-        {/* ═══ FEATURE GRID ═══════════════════════════════ */}
+        {/* â•â•â• FEATURE GRID â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <section id="features" className="relative py-20 scroll-mt-20 overflow-hidden" style={{ backgroundColor:'#F7F8FA' }}>
           <div className="pointer-events-none absolute -top-24 -right-24 h-80 w-80 rounded-full bg-orange-100 opacity-50 blur-3xl"/>
           <div className="pointer-events-none absolute -bottom-24 -left-24 h-80 w-80 rounded-full bg-teal-100 opacity-40 blur-3xl"/>
           <div className="relative mx-auto w-full max-w-[1600px] px-6 text-center">
-            <Pill c="🎯 Full Feature Suite" />
+            <Pill c="ðŸŽ¯ Full Feature Suite" />
             <h2 className="fd text-3xl md:text-4xl font-black mt-4 mb-2 text-[#0D1F2D]">One platform. Every HR need.</h2>
             <p className="text-gray-500 max-w-lg mx-auto mb-12">Less spreadsheets. More people.</p>
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4 text-left">
-              <FeatureCard icon="🧑‍💼" id="employee-dashboard" title="People Directory"   description="Profiles, org chart, docs & history."/>
-              <FeatureCard icon="⏱️"  id="attendance"          title="Time & Attendance" description="Attendance records and approval workflows."/>
-              <FeatureCard icon="🏖️" id="leave-management"    title="Leave Management"  description="Policies, accruals & one-click approvals."/>
-              <FeatureCard icon="💸" id="payroll"              title="Payroll Engine"    description="TDS, PF & ESI in under 5 minutes."/>
-              <FeatureCard icon="📊" id="analytics"            title="People Analytics"  description="Headcount, attrition & cost dashboards."/>
-              <FeatureCard icon="📱" id="mobile"               title="Mobile-First App"  description="Full HR in your pocket. Works offline."/>
-              <FeatureCard icon="🔐" id="security"             title="Security & Access" description="SSO, 2FA & complete audit trail."/>
-              <FeatureCard icon="🚀" id="onboarding"           title="Onboarding & Exit" description="E-signatures, digital offers & exit flows."/>
-              <FeatureCard icon="🏢" id="hierarchy" title="Departments & hierarchy" description="View teams and reporting structures."/>
-              <FeatureCard icon="📁" id="documents" title="HR documents" description="Keep employee documents organised."/>
-              <FeatureCard icon="🙋" id="employee-dashboard" title="Employee self-service" description="Give employees access to their HR tools."/>
-              <FeatureCard icon="🔔" id="notifications" title="Notifications" description="Keep up with HR updates and requests."/>
+              <FeatureCard icon="ðŸ§‘â€ðŸ’¼" id="employee-dashboard" title="People Directory"   description="Profiles, org chart, docs & history."/>
+              <FeatureCard icon="â±ï¸"  id="attendance"          title="Time & Attendance" description="Attendance records and approval workflows."/>
+              <FeatureCard icon="ðŸ–ï¸" id="leave-management"    title="Leave Management"  description="Policies, accruals & one-click approvals."/>
+              <FeatureCard icon="ðŸ’¸" id="payroll"              title="Payroll Engine"    description="TDS, PF & ESI in under 5 minutes."/>
+              <FeatureCard icon="ðŸ“Š" id="analytics"            title="People Analytics"  description="Headcount, attrition & cost dashboards."/>
+              <FeatureCard icon="ðŸ“±" id="mobile"               title="Mobile-First App"  description="Full HR in your pocket. Works offline."/>
+              <FeatureCard icon="ðŸ”" id="security"             title="Security & Access" description="SSO, 2FA & complete audit trail."/>
+              <FeatureCard icon="ðŸš€" id="onboarding"           title="Onboarding & Exit" description="E-signatures, digital offers & exit flows."/>
+              <FeatureCard icon="ðŸ¢" id="hierarchy" title="Departments & hierarchy" description="View teams and reporting structures."/>
+              <FeatureCard icon="ðŸ“" id="documents" title="HR documents" description="Keep employee documents organised."/>
+              <FeatureCard icon="ðŸ™‹" id="employee-dashboard" title="Employee self-service" description="Give employees access to their HR tools."/>
+              <FeatureCard icon="ðŸ””" id="notifications" title="Notifications" description="Keep up with HR updates and requests."/>
             </div>
           </div>
         </section>
@@ -1231,7 +1231,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* ═══ MOBILE APP ══════════════════════════════════ */}
+        {/* â•â•â• MOBILE APP â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <section className="py-16 bg-white overflow-hidden">
           <div className="w-full max-w-[1600px] mx-auto px-6 lg:px-10">
             <div className="grid lg:grid-cols-[.8fr_1.2fr] gap-10 lg:gap-16 items-center">
@@ -1277,33 +1277,33 @@ export default function HomePage() {
         </section>
         <section className="py-10 bg-white overflow-hidden">
           <div className="mx-auto w-full max-w-[1600px] px-6 text-center">
-            <Pill c="📱 In Your Pocket" />
+            <Pill c="ðŸ“± In Your Pocket" />
             <h2 className="fd text-2xl md:text-4xl font-black text-[#0D1F2D] mt-4 mb-3">Your entire HR, in your pocket.</h2>
-            <p className="text-gray-500 max-w-md mx-auto mb-14">Clock in, check payslips &amp; approve leaves — from anywhere.</p>
+            <p className="text-gray-500 max-w-md mx-auto mb-14">Clock in, check payslips &amp; approve leaves â€” from anywhere.</p>
             <div className="mb-10"><img src="/assets/homepage/samayahr_mobile_showcase_ai.png" alt="SamayaHR mobile app showcase with attendance, HR insights and team directory" loading="lazy" className="mx-auto block w-full max-w-[760px] max-h-[420px] h-auto object-contain" /></div>
           </div>
         </section>
 
-        {/* ═══ PRICING ════════════════════════════════════ */}
+        {/* â•â•â• PRICING â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <PricingSection />
 
-        {/* ═══ CTA ════════════════════════════════════════ */}
+        {/* â•â•â• CTA â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
         <section className="py-16 relative overflow-hidden" style={{ backgroundImage:'linear-gradient(120deg,rgba(13,31,45,.28),rgba(13,31,45,.20)),url(/assets/homepage/cta-background.webp)', backgroundSize:'cover', backgroundPosition:'center' }}>
           <div className="absolute top-10 left-10 w-30 h-30 rounded-full blur-3xl opacity-15 pointer-events-none" style={{ background:'#FF6B35' }}/>
           <div className="absolute bottom-10 right-10 w-80 h-80 rounded-full blur-3xl opacity-10 pointer-events-none" style={{ background:'#00C2A8' }}/>
           <div className="mx-auto max-w-3xl px-6 text-center relative">
             <h2 className="fd text-4xl md:text-5xl font-black text-white mb-4 leading-tight">Make workforce management simpler with SamayaHR.</h2>
             <p className="text-gray-400 mb-3 leading-relaxed">Bring your people operations together with SamayaHR.</p>
-            <p className="font-bold text-gray-500 mb-10 text-sm">No contracts · No credit card · Free for 10 people</p>
+            <p className="font-bold text-gray-500 mb-10 text-sm">No contracts Â· No credit card Â· Free for 10 people</p>
             <div className="flex flex-col sm:flex-row justify-center gap-4">
-              <Link to="/signup" className="coral-btn inline-flex items-center justify-center gap-2 rounded-xl px-10 py-4 font-bold text-white">Start Free — 5 Minutes →</Link>
+              <Link to="/signup" className="coral-btn inline-flex items-center justify-center gap-2 rounded-xl px-10 py-4 font-bold text-white">Start Free â€” 5 Minutes â†’</Link>
               <Link to="/contact" className="inline-flex items-center justify-center rounded-xl border-2 border-white/15 text-white px-10 py-4 font-bold hover:bg-white/5 hover:border-white/30 transition-all">Talk to a Human</Link>
             </div>
           </div>
         </section>
       </main>
 
-      {/* ══ FOOTER ══════════════════════════════════════════ */}
+      {/* â•â• FOOTER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
       <footer style={{ background:"linear-gradient(180deg,#09101f 0%,#060c18 100%)", position:"relative", overflow:"hidden" }}>
         {/* Top gradient accent line */}
         <div style={{ height:1, background:"linear-gradient(90deg,transparent,rgba(255,107,53,.5) 30%,rgba(0,194,168,.4) 70%,transparent)" }} />
@@ -1312,12 +1312,12 @@ export default function HomePage() {
 
         <div className="w-full max-w-[1600px] mx-auto px-6 md:px-10 pt-9">
 
-          {/* ── Main grid ── */}
+          {/* â”€â”€ Main grid â”€â”€ */}
           <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-[1.6fr_1fr_1fr_1fr_1fr] gap-6 lg:gap-7 pb-8 border-b border-white/5">
 
             {/* Brand column */}
             <div>
-              {/* Logo — mix-blend-mode:screen removes white bg on dark surface */}
+              {/* Logo â€” mix-blend-mode:screen removes white bg on dark surface */}
               <div style={{ marginBottom:10 }}>
                 <img src="/SamayaHR.png" alt="SamayaHR"
                   style={{ height:72, maxWidth:240, objectFit:"contain", objectPosition:"left", mixBlendMode:"screen", display:"block" }} />
@@ -1327,7 +1327,7 @@ export default function HomePage() {
               </p>
               {/* Trust badge */}
               <div style={{ display:"inline-flex", alignItems:"center", gap:6, padding:"4px 10px", borderRadius:99, background:"rgba(255,107,53,.07)", border:"1px solid rgba(255,107,53,.15)", marginBottom:16 }}>
-                <span style={{ fontSize:12 }}>🇮🇳</span>
+                <span style={{ fontSize:12 }}>ðŸ‡®ðŸ‡³</span>
                 <span style={{ fontSize:11, fontWeight:700, color:"#FF6B35", letterSpacing:".04em" }}>Made in India</span>
               </div>
               {/* Social icons */}
@@ -1372,7 +1372,7 @@ export default function HomePage() {
             ))}
           </div>
 
-          {/* ── Bottom bar ── */}
+          {/* â”€â”€ Bottom bar â”€â”€ */}
           <div style={{ display:"flex", alignItems:"center", justifyContent:"space-between", flexWrap:"wrap", gap:12, padding:"16px 0 20px" }}>
             {/* Left: email + compliance */}
             <div style={{ display:"flex", alignItems:"center", gap:20, flexWrap:"wrap" }}>
@@ -1404,10 +1404,10 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* ── Copyright strip ── */}
+          {/* â”€â”€ Copyright strip â”€â”€ */}
           <div style={{ borderTop:"1px solid rgba(255,255,255,.04)", padding:"12px 0", display:"flex", alignItems:"center", justifyContent:"space-between", flexWrap:"wrap", gap:10 }}>
             <p style={{ fontSize:11, color:"#283246", margin:0, fontWeight:500 }}>
-              © {new Date().getFullYear()} Zlabs Innovation Pvt. Ltd. · SamayaHR is a registered trademark.
+              Â© {new Date().getFullYear()} Zlabs Innovation Pvt. Ltd. Â· SamayaHR is a registered trademark.
             </p>
             <div style={{ display:"flex", gap:20 }}>
               {[["Privacy Policy","/privacy"],["Terms of Service","/terms"],["Cookie Policy","/cookies"]].map(([l,h]) => (
@@ -1425,3 +1425,4 @@ export default function HomePage() {
     </div>
   );
 }
+

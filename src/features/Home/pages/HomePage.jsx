@@ -1,8 +1,8 @@
-﻿import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import PricingSection from "../components/PricingSection.jsx";
 
-/* â•â• TOKENS: Navy #0D1F2D Â· Coral #FF6B35 Â· Teal #00C2A8 Â· Surface #F7F8FA â•â• */
+/* ══ TOKENS: Navy #0D1F2D · Coral #FF6B35 · Teal #00C2A8 · Surface #F7F8FA ══ */
 
 const CSS = `
 @import url('https://fonts.googleapis.com/css2?family=Sora:wght@700;800;900&family=DM+Sans:wght@400;500;600&display=swap');
@@ -56,21 +56,21 @@ h1,h2,h3{font-family:'Sora',sans-serif}
 .pulse-dot{animation:pulse-dot 2s ease-in-out infinite}
 `;
 
-/* â”€â”€â”€ helpers â”€â”€â”€ */
+/* ─── helpers ─── */
 const S = (styles) => ({ style: styles });
 const Pill = ({ c }) => <span className="spill">{c}</span>;
 const Li = ({ c }) => (
   <li
     style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 10 }}
   >
-    <span className="chteal">âœ“</span>
+    <span className="chteal">✓</span>
     <span style={{ fontSize: 14, color: "#4b5563", fontWeight: 500 }}>{c}</span>
   </li>
 );
 
-/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-   VISUAL 1 â”€ HERO: Full App Dashboard (laptop)
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+/* ══════════════════════════════════════════════════════════
+   VISUAL 1 ─ HERO: Full App Dashboard (laptop)
+══════════════════════════════════════════════════════════ */
 function HeroDashboard() {
   const [activeNav, setActiveNav] = useState(0);
   const [tick, setTick] = useState(0);
@@ -210,7 +210,7 @@ function HeroDashboard() {
                 flexShrink: 0,
               }}
             />
-            {["ðŸ“Š", "â±ï¸", "ðŸ’¸", "ðŸ‘¥", "ðŸ“…", "ðŸ”"].map((ic, i) => (
+            {["📊", "⏱️", "💸", "👥", "📅", "🔐"].map((ic, i) => (
               <div
                 key={i}
                 onClick={() => setActiveNav(i)}
@@ -322,7 +322,7 @@ function HeroDashboard() {
                 {
                   l: "Total Staff",
                   v: "124",
-                  d: "â†‘ 3 new",
+                  d: "↑ 3 new",
                   bg: "#fff",
                   dc: "#00C2A8",
                 },
@@ -342,8 +342,8 @@ function HeroDashboard() {
                 },
                 {
                   l: "Payroll Due",
-                  v: "â‚¹1.4L",
-                  d: "âœ“ Auto",
+                  v: "₹1.4L",
+                  d: "✓ Auto",
                   bg: "#f0fdf4",
                   dc: "#16a34a",
                 },
@@ -430,7 +430,7 @@ function HeroDashboard() {
                   <span
                     style={{ fontSize: 7, color: "#FF6B35", fontWeight: 700 }}
                   >
-                    View All â†’
+                    View All →
                   </span>
                 </div>
                 <div
@@ -552,7 +552,7 @@ function HeroDashboard() {
                           borderRadius: 999,
                         }}
                       >
-                        âœ“ {e.time}
+                        ✓ {e.time}
                       </div>
                     </div>
                   ))}
@@ -591,7 +591,7 @@ function HeroDashboard() {
                       className="fd"
                       style={{ fontSize: 20, fontWeight: 900, color: "#fff" }}
                     >
-                      â‚¹41,500
+                      ₹41,500
                     </div>
                     <div
                       style={{ position: "relative", width: 38, height: 38 }}
@@ -641,9 +641,9 @@ function HeroDashboard() {
                   </div>
                   <div style={{ display: "flex", gap: 5, marginBottom: 8 }}>
                     {[
-                      ["Base", "â‚¹30K", "#818cf8"],
-                      ["Bonus", "â‚¹9K", "#00C2A8"],
-                      ["Ded.", "â‚¹2.5K", "#FF6B35"],
+                      ["Base", "₹30K", "#818cf8"],
+                      ["Bonus", "₹9K", "#00C2A8"],
+                      ["Ded.", "₹2.5K", "#FF6B35"],
                     ].map(([l, v, c]) => (
                       <div
                         key={l}
@@ -719,13 +719,13 @@ function HeroDashboard() {
                     boxShadow: "0 4px 12px rgba(255,107,53,.4)",
                   }}
                 >
-                  âš¡ Run Payroll Now â†’
+                  ⚡ Run Payroll Now →
                 </button>
                 <div style={{ display: "flex", gap: 5 }}>
                   {[
-                    ["PF", "âœ“", "#00C2A8"],
-                    ["TDS", "âœ“", "#818cf8"],
-                    ["ESI", "âœ“", "#34d399"],
+                    ["PF", "✓", "#00C2A8"],
+                    ["TDS", "✓", "#818cf8"],
+                    ["ESI", "✓", "#34d399"],
                   ].map(([l, ic, c]) => (
                     <div
                       key={l}
@@ -778,9 +778,9 @@ function HeroDashboard() {
   );
 }
 
-/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-   VISUAL 1b â”€ HERO PHONE
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+/* ══════════════════════════════════════════════════════════
+   VISUAL 1b ─ HERO PHONE
+══════════════════════════════════════════════════════════ */
 function HeroPhone() {
   const [secs, setSecs] = useState(6 * 3600 + 42 * 60 + 11);
   const [pulse, setPulse] = useState(true);
@@ -908,7 +908,7 @@ function HeroPhone() {
               marginBottom: 2,
             }}
           >
-            Good morning ðŸ‘‹
+            Good morning 👋
           </div>
           <div
             className="fd"
@@ -917,7 +917,7 @@ function HeroPhone() {
             Kumar Raj
           </div>
           <div style={{ fontSize: 8, color: "#6b7280", marginTop: 2 }}>
-            Design Lead Â· Thursday
+            Design Lead · Thursday
           </div>
         </div>
         <div
@@ -1027,7 +1027,7 @@ function HeroPhone() {
                 marginBottom: 2,
               }}
             >
-              â˜• Break
+              ☕ Break
             </div>
             <div
               className="fd"
@@ -1052,7 +1052,7 @@ function HeroPhone() {
                 marginBottom: 2,
               }}
             >
-              âš¡ OT
+              ⚡ OT
             </div>
             <div
               className="fd"
@@ -1078,7 +1078,7 @@ function HeroPhone() {
               letterSpacing: ".04em",
             }}
           >
-            â¹ Stop Work
+            ⏹ Stop Work
           </button>
         </div>
         <div
@@ -1090,9 +1090,9 @@ function HeroPhone() {
           }}
         >
           {[
-            ["ðŸ“…", "Apply Leave", "3 pending", "#fff7ed"],
-            ["â‚¹", "View Payslip", "Mar 2026", "#e8fdf7"],
-            ["ðŸ“Š", "My Analytics", "98% month", "#f0f9ff"],
+            ["📅", "Apply Leave", "3 pending", "#fff7ed"],
+            ["₹", "View Payslip", "Mar 2026", "#e8fdf7"],
+            ["📊", "My Analytics", "98% month", "#f0f9ff"],
           ].map(([ic, lb, sub, bg]) => (
             <div
               key={lb}
@@ -1130,7 +1130,7 @@ function HeroPhone() {
                   <div style={{ fontSize: 7, color: "#9ca3af" }}>{sub}</div>
                 </div>
               </div>
-              <span style={{ fontSize: 11, color: "#d1d5db" }}>â€º</span>
+              <span style={{ fontSize: 11, color: "#d1d5db" }}>›</span>
             </div>
           ))}
         </div>
@@ -1139,19 +1139,19 @@ function HeroPhone() {
   );
 }
 
-/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-   VISUAL 2 â”€ ATTENDANCE
+/* ══════════════════════════════════════════════════════════
+   VISUAL 2 ─ ATTENDANCE
    Matches the real "My Attendance" page exactly:
    - Light white card (not dark)
    - SamayaHR top nav strip + Clock In button
    - Employee status bar (name, Not Started, check-in, present count)
-   - Year nav â€¹ 2026 â€º + P/L/A/H stat badges
-   - Horizontal calendar: dark header row (MONTH + day 1â€“31)
+   - Year nav ‹ 2026 › + P/L/A/H stat badges
+   - Horizontal calendar: dark header row (MONTH + day 1–31)
      then month rows (Jan/Feb/Mar) with colored badge cells
    - P=blue, A=orange, H=yellow, L=purple (matches screenshot)
    - Footer legend + Live sync dot
    - Floating GPS + streak badges
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+══════════════════════════════════════════════════════════ */
 function AttendanceVisual() {
   const now = new Date();
   const currentYear = now.getFullYear();
@@ -1297,7 +1297,7 @@ function AttendanceVisual() {
         animation: "floatY 6s ease-in-out infinite",
       }}
     >
-      {/* â”€â”€ Main white card â”€â”€ */}
+      {/* ── Main white card ── */}
       <div
         style={{
           background: "#ffffff",
@@ -1307,7 +1307,7 @@ function AttendanceVisual() {
           border: "1px solid #f1f5f9",
         }}
       >
-        {/* â”€â”€ Top nav bar: SamayaHR branding + Clock In â”€â”€ */}
+        {/* ── Top nav bar: SamayaHR branding + Clock In ── */}
         <div
           style={{
             background: "#ffffff",
@@ -1340,7 +1340,7 @@ function AttendanceVisual() {
                   letterSpacing: ".07em",
                 }}
               >
-                SAMAYAHR Â· SAMPLE
+                SAMAYAHR · SAMPLE
               </div>
               <div
                 className="fd"
@@ -1355,7 +1355,7 @@ function AttendanceVisual() {
               </div>
             </div>
           </div>
-          {/* Clock In button â€” coral, exactly like real app */}
+          {/* Clock In button — coral, exactly like real app */}
           <div
             style={{
               background: "linear-gradient(135deg,#FF6B35,#FF5722)",
@@ -1372,11 +1372,11 @@ function AttendanceVisual() {
               animation: tick % 4 === 0 ? "glow .6s ease" : "none",
             }}
           >
-            <span style={{ fontSize: 9 }}>â–¶</span> Clock In
+            <span style={{ fontSize: 9 }}>▶</span> Clock In
           </div>
         </div>
 
-        {/* â”€â”€ Employee status row â”€â”€ */}
+        {/* ── Employee status row ── */}
         <div
           style={{
             background: "#f8fafc",
@@ -1433,7 +1433,7 @@ function AttendanceVisual() {
               </span>
               <span
                 style={{ fontSize: 7, color: "#94a3b8", fontWeight: 600 }}
-              >{`TODAY Â· ${now.toLocaleDateString("en", { month: "short", day: "numeric" }).toUpperCase()}`}</span>
+              >{`TODAY · ${now.toLocaleDateString("en", { month: "short", day: "numeric" }).toUpperCase()}`}</span>
             </div>
           </div>
           {/* Check-in time */}
@@ -1450,7 +1450,7 @@ function AttendanceVisual() {
               CHECK-IN
             </div>
             <div style={{ fontSize: 12, fontWeight: 900, color: "#0D1F2D" }}>
-              â€”
+              —
             </div>
           </div>
           {/* Present count */}
@@ -1478,7 +1478,7 @@ function AttendanceVisual() {
           </div>
         </div>
 
-        {/* â”€â”€ Year nav + Stat badges â”€â”€ */}
+        {/* ── Year nav + Stat badges ── */}
         <div
           style={{
             padding: "8px 16px",
@@ -1506,7 +1506,7 @@ function AttendanceVisual() {
                 justifyContent: "center",
               }}
             >
-              â€¹
+              ‹
             </button>
             <span
               style={{
@@ -1536,7 +1536,7 @@ function AttendanceVisual() {
                 justifyContent: "center",
               }}
             >
-              â€º
+              ›
             </button>
           </div>
           {/* P / L / A / H badges */}
@@ -1587,8 +1587,8 @@ function AttendanceVisual() {
           </div>
         </div>
 
-        {/* â•â• Horizontal Calendar Grid â•â•
-            Dark header row: MONTH col + day numbers 1â€“31
+        {/* ══ Horizontal Calendar Grid ══
+            Dark header row: MONTH col + day numbers 1–31
             Then month rows with colored badge cells            */}
         <div style={{ overflowX: "auto", background: "#fff" }}>
           <div style={{ minWidth: 840 }}>
@@ -1725,7 +1725,7 @@ function AttendanceVisual() {
           </div>
         </div>
 
-        {/* â”€â”€ Legend footer â”€â”€ */}
+        {/* ── Legend footer ── */}
         <div
           style={{
             padding: "8px 16px",
@@ -1810,7 +1810,7 @@ function AttendanceVisual() {
           animation: "floatY2 4s ease-in-out infinite",
         }}
       >
-        <span style={{ fontSize: 14 }}>ðŸ“</span>
+        <span style={{ fontSize: 14 }}>📍</span>
         <div>
           <div style={{ fontSize: 9, fontWeight: 800, color: "#0D1F2D" }}>
             Calendar preview
@@ -1838,7 +1838,7 @@ function AttendanceVisual() {
           animation: "floatY2 4s ease-in-out infinite 1.2s",
         }}
       >
-        <span style={{ fontSize: 14 }}>ðŸ”¥</span>
+        <span style={{ fontSize: 14 }}>🔥</span>
         <div>
           <div style={{ fontSize: 9, fontWeight: 800, color: "#0D1F2D" }}>
             Calendar preview
@@ -1852,10 +1852,10 @@ function AttendanceVisual() {
   );
 }
 
-/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-   VISUAL 3 â”€ PAYROLL: Compact app-style card
+/* ══════════════════════════════════════════════════════════
+   VISUAL 3 ─ PAYROLL: Compact app-style card
    Proportions match the HeroDashboard density & padding
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+══════════════════════════════════════════════════════════ */
 function PayrollVisual() {
   const [animDone, setAnimDone] = useState(false);
   const [step, setStep] = useState(0);
@@ -1868,12 +1868,12 @@ function PayrollVisual() {
     };
   }, []);
 
-  const steps = ["Calculating", "Verifying", "Processing", "Complete âœ“"];
+  const steps = ["Calculating", "Verifying", "Processing", "Complete ✓"];
   const breakdown = [
-    { l: "Basic Salary", v: "â‚¹3,00,000", pct: 72, c: "#818cf8" },
-    { l: "HRA & Allowances", v: "â‚¹72,000", pct: 17, c: "#00C2A8" },
-    { l: "Bonus", v: "â‚¹43,000", pct: 10, c: "#FF6B35" },
-    { l: "Deductions", v: "â‚¹15,000", pct: 3, c: "#ef4444" },
+    { l: "Basic Salary", v: "₹3,00,000", pct: 72, c: "#818cf8" },
+    { l: "HRA & Allowances", v: "₹72,000", pct: 17, c: "#00C2A8" },
+    { l: "Bonus", v: "₹43,000", pct: 10, c: "#FF6B35" },
+    { l: "Deductions", v: "₹15,000", pct: 3, c: "#ef4444" },
   ];
 
   return (
@@ -1926,7 +1926,7 @@ function PayrollVisual() {
                   marginBottom: 2,
                 }}
               >
-                March 2026 Â· Payroll Run
+                March 2026 · Payroll Run
               </div>
               <div
                 className="fd"
@@ -1937,7 +1937,7 @@ function PayrollVisual() {
                   lineHeight: 1,
                 }}
               >
-                â‚¹4,15,000
+                ₹4,15,000
               </div>
               <div
                 style={{
@@ -1947,7 +1947,7 @@ function PayrollVisual() {
                   marginTop: 4,
                 }}
               >
-                â†‘ â‚¹12,000 from Feb
+                ↑ ₹12,000 from Feb
               </div>
             </div>
             <div
@@ -2158,7 +2158,7 @@ function PayrollVisual() {
                     }}
                   >
                     <div style={{ fontSize: 11, fontWeight: 900, color: c }}>
-                      âœ“
+                      ✓
                     </div>
                     <div
                       style={{
@@ -2242,7 +2242,7 @@ function PayrollVisual() {
               letterSpacing: ".02em",
             }}
           >
-            âš¡ Release All Payments â†’
+            ⚡ Release All Payments →
           </button>
         </div>
       </div>
@@ -2261,7 +2261,7 @@ function PayrollVisual() {
           animation: "floatY2 4s ease-in-out infinite 0.8s",
         }}
       >
-        <span style={{ fontSize: 13 }}>ðŸ“‘</span>
+        <span style={{ fontSize: 13 }}>📑</span>
         <div>
           <div style={{ fontSize: 9, fontWeight: 800, color: "#fff" }}>
             TDS Auto-Filed
@@ -2273,7 +2273,7 @@ function PayrollVisual() {
               fontWeight: 700,
             }}
           >
-            â‚¹58,800 this month
+            ₹58,800 this month
           </div>
         </div>
       </div>
@@ -2293,7 +2293,7 @@ function PayrollVisual() {
           animation: "floatY2 4s ease-in-out infinite 2s",
         }}
       >
-        <span style={{ fontSize: 13 }}>ðŸ“§</span>
+        <span style={{ fontSize: 13 }}>📧</span>
         <div>
           <div style={{ fontSize: 9, fontWeight: 800, color: "#0D1F2D" }}>
             14 Payslips Sent
@@ -2307,9 +2307,9 @@ function PayrollVisual() {
   );
 }
 
-/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-   VISUAL 4 â”€ FACE RECOGNITION
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+/* ══════════════════════════════════════════════════════════
+   VISUAL 4 ─ FACE RECOGNITION
+══════════════════════════════════════════════════════════ */
 function MobileVisual() {
   const [secs, setSecs] = useState(23531);
   const [chartTick, setChartTick] = useState(0);
@@ -2437,7 +2437,7 @@ function MobileVisual() {
                       marginBottom: 2,
                     }}
                   >
-                    â†‘ +3 this month
+                    ↑ +3 this month
                   </div>
                 </div>
               </div>
@@ -2619,7 +2619,7 @@ function MobileVisual() {
                   fontWeight: 700,
                 }}
               >
-                Good morning ðŸ‘‹
+                Good morning 👋
               </div>
               <div
                 className="fd"
@@ -2639,7 +2639,7 @@ function MobileVisual() {
                   marginTop: 1,
                 }}
               >
-                Design Lead Â· Thursday
+                Design Lead · Thursday
               </div>
             </div>
             <div
@@ -2734,14 +2734,14 @@ function MobileVisual() {
                   cursor: "pointer",
                 }}
               >
-                â¹ Stop Work
+                ⏹ Stop Work
               </button>
             </div>
             {[
-              ["ðŸ“…", "Apply Leave", "#edfcf8", "#00C2A8"],
-              ["â‚¹", "Payslip", "#f5f3ff", "#818cf8"],
-              ["ðŸ“Š", "Attendance", "#fff7ed", "#FF6B35"],
-              ["ðŸ‘¥", "My Team", "#f0fdf4", "#16a34a"],
+              ["📅", "Apply Leave", "#edfcf8", "#00C2A8"],
+              ["₹", "Payslip", "#f5f3ff", "#818cf8"],
+              ["📊", "Attendance", "#fff7ed", "#FF6B35"],
+              ["👥", "My Team", "#f0fdf4", "#16a34a"],
             ].map(([ic, lb, bg, c]) => (
               <div
                 key={lb}
@@ -2859,9 +2859,9 @@ function MobileVisual() {
                   marginBottom: 9,
                 }}
               >
-                <span style={{ fontSize: 8, color: "#9ca3af" }}>ðŸ”</span>
+                <span style={{ fontSize: 8, color: "#9ca3af" }}>🔍</span>
                 <span style={{ fontSize: 8, color: "#d1d5db" }}>
-                  Search employeesâ€¦
+                  Search employees…
                 </span>
               </div>
               <div
@@ -3036,9 +3036,9 @@ function MobileVisual() {
   );
 }
 
-/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+/* ══════════════════════════════════════════════════════════
    FEATURE CARD
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+══════════════════════════════════════════════════════════ */
 function FeatureCard({ title, description, icon, id }) {
   return (
     <Link
@@ -3055,16 +3055,16 @@ function FeatureCard({ title, description, icon, id }) {
         </h3>
         <p className="text-sm text-gray-500 leading-relaxed">{description}</p>
         <div className="mt-3 flex items-center gap-1 text-xs font-bold text-[#FF6B35] opacity-0 group-hover:opacity-100 transition-opacity">
-          Learn more â†’
+          Learn more →
         </div>
       </div>
     </Link>
   );
 }
 
-/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+/* ══════════════════════════════════════════════════════════
    PAGE
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+══════════════════════════════════════════════════════════ */
 export default function HomePage() {
   const [scrolled, setScrolled] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -3086,16 +3086,16 @@ export default function HomePage() {
   };
 
   const ticker = [
-    { icon: "âš¡", label: "Simpler Payroll Workflows" },
-    { icon: "ðŸ§ ", label: "Clear HR Insights" },
-    { icon: "ðŸ•", label: "One-Click Attendance" },
-    { icon: "ðŸŒ¿", label: "Paperless Onboarding" },
-    { icon: "ðŸ“Š", label: "Live Workforce Analytics" },
-    { icon: "ðŸ”", label: "Bank-Grade Security" },
-    { icon: "ðŸ“²", label: "iOS & Android App" },
-    { icon: "ðŸŽ¯", label: "OKR & Goal Alignment" },
-    { icon: "ðŸ¤", label: "Dedicated HR Expert" },
-    { icon: "ðŸŒ", label: "Pan-India Compliance" },
+    { icon: "⚡", label: "Simpler Payroll Workflows" },
+    { icon: "🧠", label: "Clear HR Insights" },
+    { icon: "🕐", label: "One-Click Attendance" },
+    { icon: "🌿", label: "Paperless Onboarding" },
+    { icon: "📊", label: "Live Workforce Analytics" },
+    { icon: "🔐", label: "Bank-Grade Security" },
+    { icon: "📲", label: "iOS & Android App" },
+    { icon: "🎯", label: "OKR & Goal Alignment" },
+    { icon: "🤝", label: "Dedicated HR Expert" },
+    { icon: "🌏", label: "Pan-India Compliance" },
   ];
 
   return (
@@ -3105,7 +3105,7 @@ export default function HomePage() {
     >
       <style>{CSS}</style>
 
-      {/* â•â• NAVBAR â•â• */}
+      {/* ══ NAVBAR ══ */}
       <header
         className={`fixed top-0 left-0 w-full z-[100] transition-all duration-300 ${scrolled ? "bg-white/97 backdrop-blur-2xl border-b border-gray-100 shadow-[0_2px_24px_rgba(0,0,0,.07)]" : "bg-white/90 backdrop-blur-md border-b border-gray-100/80"}`}
       >
@@ -3170,7 +3170,7 @@ export default function HomePage() {
                     {[
                       {
                         href: "/features/attendance",
-                        icon: "â±ï¸",
+                        icon: "⏱️",
                         col: "bg-amber-50",
                         ic: "text-amber-600",
                         title: "Time & Attendance",
@@ -3178,7 +3178,7 @@ export default function HomePage() {
                       },
                       {
                         href: "/features/payroll",
-                        icon: "ðŸ’¸",
+                        icon: "💸",
                         col: "bg-teal-50",
                         ic: "text-teal-600",
                         title: "Payroll & Compliance",
@@ -3186,7 +3186,7 @@ export default function HomePage() {
                       },
                       {
                         href: "/features/leave-management",
-                        icon: "ðŸ–ï¸",
+                        icon: "🏖️",
                         col: "bg-sky-50",
                         ic: "text-sky-500",
                         title: "Leave Management",
@@ -3194,7 +3194,7 @@ export default function HomePage() {
                       },
                       {
                         href: "/features/employee-dashboard",
-                        icon: "ðŸ‘¥",
+                        icon: "👥",
                         col: "bg-violet-50",
                         ic: "text-violet-500",
                         title: "Employee Directory",
@@ -3202,7 +3202,7 @@ export default function HomePage() {
                       },
                       {
                         href: "/features/analytics",
-                        icon: "ðŸ“ˆ",
+                        icon: "📈",
                         col: "bg-orange-50",
                         ic: "text-orange-500",
                         title: "Analytics & Reports",
@@ -3210,7 +3210,7 @@ export default function HomePage() {
                       },
                       {
                         href: "/features/onboarding",
-                        icon: "ðŸš€",
+                        icon: "🚀",
                         col: "bg-rose-50",
                         ic: "text-rose-500",
                         title: "Onboarding & Offboarding",
@@ -3218,7 +3218,7 @@ export default function HomePage() {
                       },
                       {
                         href: "/features/mobile",
-                        icon: "ðŸ“±",
+                        icon: "📱",
                         col: "bg-green-50",
                         ic: "text-green-600",
                         title: "Mobile App",
@@ -3226,7 +3226,7 @@ export default function HomePage() {
                       },
                       {
                         href: "/features/security",
-                        icon: "ðŸ”",
+                        icon: "🔐",
                         col: "bg-slate-50",
                         ic: "text-slate-600",
                         title: "Security & Roles",
@@ -3262,7 +3262,7 @@ export default function HomePage() {
                       to="/features"
                       className="text-xs font-bold text-[#FF6B35] hover:underline"
                     >
-                      View all â†’
+                      View all →
                     </Link>
                   </div>
                 </div>
@@ -3293,25 +3293,25 @@ export default function HomePage() {
                         By team size
                       </p>
                       <span className="text-[10px] font-semibold text-gray-300">
-                        01 ï¿½ 03
+                        01 � 03
                       </span>
                     </div>
                     {[
                       {
                         href: "/solutions/startups",
-                        icon: "ðŸŒ±",
+                        icon: "🌱",
                         title: "Startups",
-                        sub: "1ï¿½50 employees",
+                        sub: "1�50 employees",
                       },
                       {
                         href: "/solutions/smb",
-                        icon: "ðŸ¢",
+                        icon: "🏢",
                         title: "Small Business",
-                        sub: "50ï¿½500 employees",
+                        sub: "50�500 employees",
                       },
                       {
                         href: "/solutions/enterprise",
-                        icon: "ðŸ›ï¸",
+                        icon: "🏛️",
                         title: "Enterprise",
                         sub: "500+ employees",
                       },
@@ -3356,17 +3356,17 @@ export default function HomePage() {
                       {[
                         {
                           href: "/solutions/tech",
-                          icon: "ðŸ’»",
+                          icon: "💻",
                           title: "Technology",
                         },
                         {
                           href: "/solutions/retail",
-                          icon: "ðŸ›ï¸",
+                          icon: "🛍️",
                           title: "Retail & FMCG",
                         },
                         {
                           href: "/solutions/healthcare",
-                          icon: "ðŸ¥",
+                          icon: "🏥",
                           title: "Healthcare",
                         },
                       ].map((s) => (
@@ -3416,11 +3416,11 @@ export default function HomePage() {
               <div className="absolute top-full -left-2 pt-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-2 group-hover:translate-y-0 z-50">
                 <div className="w-[300px] bg-white rounded-[24px] shadow-[0_24px_70px_rgba(13,31,45,.18)] border border-white p-4 ring-1 ring-[#0D1F2D]/[.04]">
                   {[
-                    ["ðŸ“–", "Documentation", "/docs"],
-                    ["ðŸ“", "HR Blog", "/blog"],
-                    ["ðŸŽ“", "Learning Hub", "/academy"],
-                    ["ðŸ’¡", "Help & Support", "/help-center"],
-                    ["ðŸ“£", "What's New", "/changelog"],
+                    ["📖", "Documentation", "/docs"],
+                    ["📝", "HR Blog", "/blog"],
+                    ["🎓", "Learning Hub", "/academy"],
+                    ["💡", "Help & Support", "/help-center"],
+                    ["📣", "What's New", "/changelog"],
                   ].map(([icon, label, href]) => (
                     <Link
                       key={href}
@@ -3556,7 +3556,7 @@ export default function HomePage() {
               </svg>
               <input
                 type="text"
-                placeholder="Search features, payroll, attendanceâ€¦"
+                placeholder="Search features, payroll, attendance…"
                 className="flex-1 py-3 bg-transparent text-[#0D1F2D] outline-none placeholder:text-gray-400 text-sm"
                 autoFocus={searchOpen}
               />
@@ -3609,7 +3609,7 @@ export default function HomePage() {
                 to="/signup"
                 className="w-full text-center py-2.5 rounded-xl text-sm font-bold text-white coral-btn"
               >
-                Start Free â†’
+                Start Free →
               </Link>
             </div>
           </div>
@@ -3617,7 +3617,7 @@ export default function HomePage() {
       </header>
 
       <main className="flex-1 pt-[102px]">
-        {/* â•â•â• HERO â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ═══ HERO ════════════════════════════════════ */}
         <section className="relative isolate w-full min-w-0 overflow-hidden bg-[#070d1a] px-6 pb-20 pt-14">
           <img
             src="/assets/homepage/samayahr_hero_wide.jpg"
@@ -3697,13 +3697,13 @@ export default function HomePage() {
                 >
                   <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
                 </svg>
-                Setup under 5 minutes Â· No credit card needed
+                Setup under 5 minutes · No credit card needed
               </p>
             </div>
           </div>
         </section>
 
-        {/* â•â•â• TICKER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ═══ TICKER ═══════════════════════════════════ */}
         <section className="py-4 bg-white border-y border-gray-100 overflow-hidden ticker-mask">
           <div
             className="flex whitespace-nowrap"
@@ -3715,17 +3715,17 @@ export default function HomePage() {
                 <span className="text-sm font-semibold text-gray-600 whitespace-nowrap">
                   {item.label}
                 </span>
-                <span className="ml-6 text-gray-200">â—†</span>
+                <span className="ml-6 text-gray-200">◆</span>
               </div>
             ))}
           </div>
         </section>
 
-        {/* â•â•â• ATTENDANCE â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ═══ ATTENDANCE ════════════════════════════════ */}
         <section className="py-16 bg-white overflow-hidden">
           <div className="mx-auto w-full max-w-[1600px] px-6 lg:flex lg:items-center lg:gap-14">
             <div className="lg:w-[340px] shrink-0 mb-10 lg:mb-0">
-              <Pill c="â° Smart Attendance" />
+              <Pill c="⏰ Smart Attendance" />
               <h2 className="fd text-3xl md:text-4xl font-black text-[#0D1F2D] mt-4 mb-3 leading-tight">
                 Know who's in, out
                 <br />
@@ -3747,10 +3747,10 @@ export default function HomePage() {
                 to="/solutions/attendance"
                 className="inline-flex items-center gap-2 text-[#FF6B35] font-bold text-sm hover:gap-3 transition-all"
               >
-                Explore Attendance â†’
+                Explore Attendance →
               </Link>
             </div>
-            {/* RIGHT: AttendanceVisual â€” same slot, same size, new design */}
+            {/* RIGHT: AttendanceVisual — same slot, same size, new design */}
             <div
               className="flex-1 relative min-w-0"
               style={{ paddingTop: 16, paddingBottom: 16 }}
@@ -3767,14 +3767,14 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* â•â•â• STATS LIGHT â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ═══ STATS LIGHT ═══════════════════════════════ */}
         <section className="py-8" style={{ backgroundColor: "#F7F8FA" }}>
           <div className="mx-auto w-full max-w-[1600px] px-6">
             <div className="grid md:grid-cols-3 gap-4">
               {[
-                ["ðŸ‘¥", "Employee records", "Profiles, teams and documents"],
-                ["â±ï¸", "Attendance", "Daily check-ins and history"],
-                ["ðŸ“„", "HR workflows", "Leave and payroll tasks"],
+                ["👥", "Employee records", "Profiles, teams and documents"],
+                ["⏱️", "Attendance", "Daily check-ins and history"],
+                ["📄", "HR workflows", "Leave and payroll tasks"],
               ].map(([ic, v, l]) => (
                 <div
                   key={v}
@@ -3795,11 +3795,11 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* â•â•â• PAYROLL â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ═══ PAYROLL ════════════════════════════════════ */}
         <section className="py-16 bg-white border-y border-gray-100 overflow-hidden">
           <div className="mx-auto w-full max-w-[1600px] px-6 lg:flex lg:items-center lg:flex-row-reverse lg:gap-14">
             <div className="lg:w-[340px] shrink-0 mb-10 lg:mb-0">
-              <Pill c="ðŸ’¸ Payroll & Compliance" />
+              <Pill c="💸 Payroll & Compliance" />
               <h2 className="fd text-3xl md:text-4xl font-black text-[#0D1F2D] mt-4 mb-3 leading-tight">
                 Payday in minutes,
                 <br />
@@ -3821,7 +3821,7 @@ export default function HomePage() {
                 to="/solutions/payroll"
                 className="inline-flex items-center gap-2 text-[#FF6B35] font-bold text-sm hover:gap-3 transition-all"
               >
-                Explore Payroll â†’
+                Explore Payroll →
               </Link>
             </div>
             <div
@@ -3839,7 +3839,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* â•â•â• FACE RECOGNITION â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ═══ FACE RECOGNITION ══════════════════════════ */}
         <section
           className="py-8 overflow-hidden"
           style={{ backgroundColor: "#F7F8FA" }}
@@ -3876,13 +3876,13 @@ export default function HomePage() {
                 to="/solutions/bookdemo"
                 className="coral-btn inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-bold text-white"
               >
-                Watch it Live â†’
+                Watch it Live →
               </Link>
             </div>
           </div>
         </section>
 
-        {/* â•â•â• DARK NUMBERS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ═══ DARK NUMBERS ═══════════════════════════════ */}
         <section
           className="py-5"
           style={{
@@ -3893,9 +3893,9 @@ export default function HomePage() {
           <div className="mx-auto w-full max-w-[1600px] px-6">
             <div className="grid md:grid-cols-3 gap-0 divide-y md:divide-y-0 md:divide-x divide-white/10">
               {[
-                ["ðŸ‘¥", "People", "Employee records"],
-                ["â±ï¸", "Attendance", "Daily check-ins"],
-                ["ðŸ“„", "Workflows", "Leave and payroll"],
+                ["👥", "People", "Employee records"],
+                ["⏱️", "Attendance", "Daily check-ins"],
+                ["📄", "Workflows", "Leave and payroll"],
               ].map(([ic, v, l]) => (
                 <div key={l} className="p-10 text-center">
                   <div className="text-2xl mb-2">{ic}</div>
@@ -3907,25 +3907,25 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* â•â•â• AUTOMATION â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ═══ AUTOMATION ════════════════════════════════ */}
         <section className="py-20 bg-white overflow-hidden">
           <div className="mx-auto w-full max-w-[1600px] px-6 lg:flex lg:items-center lg:gap-16">
             <div className="flex-1 mb-12 lg:mb-0">
-              <Pill c="âš¡ Workflow Automation" />
+              <Pill c="⚡ Workflow Automation" />
               <h2 className="fd text-3xl md:text-4xl font-black text-[#0D1F2D] mt-5 mb-4 leading-tight">
                 Your HR deserves
                 <br />
                 <span className="g-teal">a smarter co-pilot.</span>
               </h2>
               <p className="text-gray-500 mb-8 text-[16px] leading-relaxed max-w-md">
-                No-code workflows â€” from onboarding emails to payroll
+                No-code workflows — from onboarding emails to payroll
                 reminders, fully automated.
               </p>
               <Link
                 to="/signup"
                 className="coral-btn inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-bold text-white"
               >
-                Automate Your HR â†’
+                Automate Your HR →
               </Link>
             </div>
             <div className="flex-1 relative h-72 flex items-center justify-center">
@@ -3934,7 +3934,7 @@ export default function HomePage() {
                   {
                     pos: "absolute top-0 right-8",
                     delay: "0s",
-                    icon: "ðŸ‘¥",
+                    icon: "👥",
                     title: "Team Directory",
                     bg: "bg-orange-50",
                     ic: "bg-orange-100",
@@ -3942,7 +3942,7 @@ export default function HomePage() {
                   {
                     pos: "absolute top-16 left-0",
                     delay: "1s",
-                    icon: "âš™ï¸",
+                    icon: "⚙️",
                     title: "Flow Triggered",
                     bg: "bg-teal-50",
                     ic: "bg-teal-100",
@@ -3950,7 +3950,7 @@ export default function HomePage() {
                   {
                     pos: "absolute bottom-0 right-0",
                     delay: "2s",
-                    icon: "ðŸ“…",
+                    icon: "📅",
                     title: "Leave Approved",
                     bg: "bg-blue-50",
                     ic: "bg-blue-100",
@@ -3958,7 +3958,7 @@ export default function HomePage() {
                   {
                     pos: "absolute bottom-12 left-8",
                     delay: "3s",
-                    icon: "ðŸ“‹",
+                    icon: "📋",
                     title: "Payroll Processed",
                     bg: "bg-purple-50",
                     ic: "bg-purple-100",
@@ -3988,7 +3988,7 @@ export default function HomePage() {
                       background: "linear-gradient(135deg,#e8fdf7,#fff3ee)",
                     }}
                   >
-                    ðŸ§‘â€ðŸ’¼
+                    🧑‍💼
                   </div>
                 </div>
               </div>
@@ -3996,7 +3996,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* â•â•â• FEATURE GRID â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ═══ FEATURE GRID ═══════════════════════════════ */}
         <section
           id="features"
           className="relative py-20 scroll-mt-20 overflow-hidden"
@@ -4005,7 +4005,7 @@ export default function HomePage() {
           <div className="pointer-events-none absolute -top-24 -right-24 h-80 w-80 rounded-full bg-orange-100 opacity-50 blur-3xl" />
           <div className="pointer-events-none absolute -bottom-24 -left-24 h-80 w-80 rounded-full bg-teal-100 opacity-40 blur-3xl" />
           <div className="relative mx-auto w-full max-w-[1600px] px-6 text-center">
-            <Pill c="ðŸŽ¯ Full Feature Suite" />
+            <Pill c="🎯 Full Feature Suite" />
             <h2 className="fd text-3xl md:text-4xl font-black mt-4 mb-2 text-[#0D1F2D]">
               One platform. Every HR need.
             </h2>
@@ -4014,73 +4014,73 @@ export default function HomePage() {
             </p>
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4 text-left">
               <FeatureCard
-                icon="ðŸ§‘â€ðŸ’¼"
+                icon="🧑‍💼"
                 id="employee-dashboard"
                 title="People Directory"
                 description="Profiles, org chart, docs & history."
               />
               <FeatureCard
-                icon="â±ï¸"
+                icon="⏱️"
                 id="attendance"
                 title="Time & Attendance"
                 description="Attendance records and approval workflows."
               />
               <FeatureCard
-                icon="ðŸ–ï¸"
+                icon="🏖️"
                 id="leave-management"
                 title="Leave Management"
                 description="Policies, accruals & one-click approvals."
               />
               <FeatureCard
-                icon="ðŸ’¸"
+                icon="💸"
                 id="payroll"
                 title="Payroll Engine"
                 description="TDS, PF & ESI in under 5 minutes."
               />
               <FeatureCard
-                icon="ðŸ“Š"
+                icon="📊"
                 id="analytics"
                 title="People Analytics"
                 description="Headcount, attrition & cost dashboards."
               />
               <FeatureCard
-                icon="ðŸ“±"
+                icon="📱"
                 id="mobile"
                 title="Mobile-First App"
                 description="Full HR in your pocket. Works offline."
               />
               <FeatureCard
-                icon="ðŸ”"
+                icon="🔐"
                 id="security"
                 title="Security & Access"
                 description="SSO, 2FA & complete audit trail."
               />
               <FeatureCard
-                icon="ðŸš€"
+                icon="🚀"
                 id="onboarding"
                 title="Onboarding & Exit"
                 description="E-signatures, digital offers & exit flows."
               />
               <FeatureCard
-                icon="ðŸ¢"
+                icon="🏢"
                 id="hierarchy"
                 title="Departments & hierarchy"
                 description="View teams and reporting structures."
               />
               <FeatureCard
-                icon="ðŸ“"
+                icon="📁"
                 id="documents"
                 title="HR documents"
                 description="Keep employee documents organised."
               />
               <FeatureCard
-                icon="ðŸ™‹"
+                icon="🙋"
                 id="employee-dashboard"
                 title="Employee self-service"
                 description="Give employees access to their HR tools."
               />
               <FeatureCard
-                icon="ðŸ””"
+                icon="🔔"
                 id="notifications"
                 title="Notifications"
                 description="Keep up with HR updates and requests."
@@ -4128,7 +4128,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* â•â•â• MOBILE APP â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ═══ MOBILE APP ══════════════════════════════════ */}
         <section className="py-16 bg-white overflow-hidden">
           <div className="w-full max-w-[1600px] mx-auto px-6 lg:px-10">
             <div className="grid lg:grid-cols-[.8fr_1.2fr] gap-10 lg:gap-16 items-center">
@@ -4214,12 +4214,12 @@ export default function HomePage() {
         </section>
         <section className="py-10 bg-white overflow-hidden">
           <div className="mx-auto w-full max-w-[1600px] px-6 text-center">
-            <Pill c="ðŸ“± In Your Pocket" />
+            <Pill c="📱 In Your Pocket" />
             <h2 className="fd text-2xl md:text-4xl font-black text-[#0D1F2D] mt-4 mb-3">
               Your entire HR, in your pocket.
             </h2>
             <p className="text-gray-500 max-w-md mx-auto mb-14">
-              Clock in, check payslips &amp; approve leaves â€” from anywhere.
+              Clock in, check payslips &amp; approve leaves — from anywhere.
             </p>
             <div className="mb-10">
               <img
@@ -4232,10 +4232,10 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* â•â•â• PRICING â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ═══ PRICING ════════════════════════════════════ */}
         <PricingSection />
 
-        {/* â•â•â• CTA â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+        {/* ═══ CTA ════════════════════════════════════════ */}
         <section
           className="py-16 relative overflow-hidden"
           style={{
@@ -4261,14 +4261,14 @@ export default function HomePage() {
               Bring your people operations together with SamayaHR.
             </p>
             <p className="font-bold text-gray-500 mb-10 text-sm">
-              No contracts Â· No credit card Â· Free for 10 people
+              No contracts · No credit card · Free for 10 people
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-4">
               <Link
                 to="/signup"
                 className="coral-btn inline-flex items-center justify-center gap-2 rounded-xl px-10 py-4 font-bold text-white"
               >
-                Start Free â€” 5 Minutes â†’
+                Start Free — 5 Minutes →
               </Link>
               <Link
                 to="/contact"
@@ -4281,7 +4281,7 @@ export default function HomePage() {
         </section>
       </main>
 
-      {/* â•â• FOOTER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
+      {/* ══ FOOTER ══════════════════════════════════════════ */}
       <footer
         style={{
           background: "linear-gradient(180deg,#09101f 0%,#060c18 100%)",
@@ -4313,11 +4313,11 @@ export default function HomePage() {
         />
 
         <div className="w-full max-w-[1600px] mx-auto px-6 md:px-10 pt-9">
-          {/* â”€â”€ Main grid â”€â”€ */}
+          {/* ── Main grid ── */}
           <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-[1.6fr_1fr_1fr_1fr_1fr] gap-6 lg:gap-7 pb-8 border-b border-white/5">
             {/* Brand column */}
             <div>
-              {/* Logo â€” mix-blend-mode:screen removes white bg on dark surface */}
+              {/* Logo — mix-blend-mode:screen removes white bg on dark surface */}
               <div style={{ marginBottom: 10 }}>
                 <img
                   src="/SamayaHR.png"
@@ -4357,7 +4357,7 @@ export default function HomePage() {
                   marginBottom: 16,
                 }}
               >
-                <span style={{ fontSize: 12 }}>ðŸ‡®ðŸ‡³</span>
+                <span style={{ fontSize: 12 }}>🇮🇳</span>
                 <span
                   style={{
                     fontSize: 11,
@@ -4515,7 +4515,7 @@ export default function HomePage() {
             ))}
           </div>
 
-          {/* â”€â”€ Bottom bar â”€â”€ */}
+          {/* ── Bottom bar ── */}
           <div
             style={{
               display: "flex",
@@ -4642,7 +4642,7 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* â”€â”€ Copyright strip â”€â”€ */}
+          {/* ── Copyright strip ── */}
           <div
             style={{
               borderTop: "1px solid rgba(255,255,255,.04)",
@@ -4662,7 +4662,7 @@ export default function HomePage() {
                 fontWeight: 500,
               }}
             >
-              Â© {new Date().getFullYear()} Zlabs Innovation Pvt. Ltd. Â·
+              © {new Date().getFullYear()} Zlabs Innovation Pvt. Ltd. ·
               SamayaHR is a registered trademark.
             </p>
             <div style={{ display: "flex", gap: 20 }}>

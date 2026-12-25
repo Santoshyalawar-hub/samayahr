@@ -3661,7 +3661,7 @@ export default function HomePage() {
                 ))}
               </div>
               <h1 className="fd text-4xl sm:text-5xl lg:text-[58px] font-black tracking-tight text-white mb-5 leading-[1.04]">
-                <span className="g-coral">Your Peoplee&amp;</span>
+                <span className="g-coral">Your People&amp;</span>
                 <span className="block">All in One Place</span>
               </h1>
               <p className="mx-auto w-full min-w-0 max-w-lg text-[17px] text-white/80 mb-9 leading-relaxed lg:mx-0">
@@ -3918,8 +3918,8 @@ export default function HomePage() {
                 <span className="g-teal">a smarter co-pilot.</span>
               </h2>
               <p className="text-gray-500 mb-8 text-[16px] leading-relaxed max-w-md">
-                No-code workflows — from onboarding emails to payroll
-                reminders, fully automated.
+                No-code workflows — from onboarding emails to payroll reminders,
+                fully automated.
               </p>
               <Link
                 to="/signup"
@@ -4662,8 +4662,8 @@ export default function HomePage() {
                 fontWeight: 500,
               }}
             >
-              © {new Date().getFullYear()} Zlabs Innovation Pvt. Ltd. ·
-              SamayaHR is a registered trademark.
+              © {new Date().getFullYear()} Zlabs Innovation Pvt. Ltd. · SamayaHR
+              is a registered trademark.
             </p>
             <div style={{ display: "flex", gap: 20 }}>
               {[

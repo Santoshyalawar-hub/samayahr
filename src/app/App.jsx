@@ -10,6 +10,7 @@ import HomePage           from "../features/Home/pages/HomePage.jsx";
 import BookDemo     from "../features/Home/pages/BookDemo.jsx";
 import SignupPage   from "../features/Home/pages/Signuppage.jsx";
 import FeaturesPage from "../features/Home/pages/FeaturesPage.jsx";
+import HrmsSoftwarePage from "../features/Home/pages/HrmsSoftwarePage.jsx";
 
 import AttendanceFeaturePage      from "../features/Home/pages/Attendancefeaturepage.jsx";
 import PayrollFeaturePage         from "../features/Home/pages/Payrollfeaturepage.jsx";
@@ -61,6 +62,7 @@ function AppRoutes() {
 
       {/* ── MARKETING ── */}
       <Route path="/features"                        element={<FeaturesPage />} />
+      <Route path="/hrms-software"              element={<HrmsSoftwarePage />} />
       <Route path="/demo"                            element={<BookDemo />} />  {/* ← changed from /solutions/bookdemo */}
       <Route path="/solutions/bookdemo"              element={<Navigate to="/demo" replace />} />  {/* ← old URL still works, redirects to /demo */}
       <Route path="/features/attendance"             element={<AttendanceFeaturePage />} />

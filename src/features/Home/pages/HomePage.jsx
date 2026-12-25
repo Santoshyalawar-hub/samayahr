@@ -1020,10 +1020,10 @@ export default function HomePage() {
                 ))}
               </div>
               <h1 className="fd text-4xl sm:text-5xl lg:text-[58px] font-black tracking-tight text-white mb-5 leading-[1.04]">
-                <span className="g-coral">SamayaHR HR Management &amp; Employee Management Software</span>
+                <span className="g-coral">SamayaHR HRMS &amp; Employee Management Software</span>
               </h1>
               <p className="mx-auto w-full min-w-0 max-w-lg text-[17px] text-white/80 mb-9 leading-relaxed lg:mx-0">
-                Payroll, attendance, leaves &amp; compliance â€” all in one place, built for India.
+                HRMS software for employee management, HR operations, attendance, payroll, and workforce management — all in one place, built for India.
               </p>
               <div className="flex flex-col sm:flex-row justify-center lg:justify-start gap-3">
                 <Link to="/demo" className="coral-btn inline-flex items-center justify-center gap-2 rounded-xl px-8 py-4 text-sm font-bold text-white">
@@ -1425,4 +1425,5 @@ export default function HomePage() {
     </div>
   );
 }
+
 

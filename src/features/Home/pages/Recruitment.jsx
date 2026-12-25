@@ -1,4 +1,5 @@
 import React from 'react';
+import SiteFooter from "../components/SiteFooter.jsx";
 
 export default function RecruitmentPage() {
   return (
@@ -77,9 +78,7 @@ export default function RecruitmentPage() {
       </main>
 
       {/* Simple Footer */}
-      <footer className="bg-white border-t border-slate-200 py-8 text-center text-xs text-slate-400">
-        &copy; {new Date().getFullYear()} Zlabs Inc. All rights reserved.
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

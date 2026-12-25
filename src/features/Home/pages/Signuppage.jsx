@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import SiteFooter from "../components/SiteFooter.jsx";
 
 const S = `
   @import url('https://fonts.googleapis.com/css2?family=Sora:wght@700;800;900&family=DM+Sans:wght@400;500;600&display=swap');
@@ -109,9 +110,7 @@ export default function SignupPage() {
       </section>
 
       {/* ── Footer ── */}
-      <footer style={{background:'#080e1a',padding:'24px',textAlign:'center',fontSize:12,color:'#4b5563'}}>
-        © {new Date().getFullYear()} Zlabs Innovation Private Limited · All rights reserved
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

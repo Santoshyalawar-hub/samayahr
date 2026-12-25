@@ -1,5 +1,6 @@
 ﻿import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import SiteFooter from "../components/SiteFooter.jsx";
 
 const pageUrl = 'https://samayahr.in/hrms-software';
 const pageDescription = 'Explore SamayaHR, an HRMS solution designed to simplify employee management and HR operations for businesses.';
@@ -159,10 +160,7 @@ export default function HrmsSoftwarePage() {
         </div>
       </main>
 
-      <footer style={{ background: '#080e1a', padding: '24px', textAlign: 'center', fontSize: 13, color: '#a8b0bd' }}>
-        <Link to="/" style={{ color: '#fff', textDecoration: 'none', fontWeight: 700 }}>SamayaHR</Link>
-        <span> · HRMS and employee management</span>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }
